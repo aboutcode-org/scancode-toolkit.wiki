@@ -68,7 +68,7 @@ as open source software to give software development teams the opportunity to pe
 software audit function as they like on their own. 
 
 If you have questions or are interested in nexB-provided training or support for ScanCode, please 
-send us a note at sales@scancode.io. or visit http://www.nexb.com/.
+send us a note at info@scancode.io or visit http://www.nexb.com/.
 
 We are part of nexB Inc. and most of us are located in the San Francisco Bay Area.
 Our mission is to provide the tools and services that enable and accelerate

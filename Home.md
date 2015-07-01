@@ -1,4 +1,4 @@
-**the ScanCode toolkit is a tool to scan code and detect licenses, copyrights and more**
+**ScanCode is a tool to scan code and detect licenses, copyrights and more**
 
 
 **Why ScanCode?**

@@ -1,8 +1,10 @@
 ## Roadmap
 Features and improvements we are planning or working on:
 
-### additional clues detection
-- [ ] basic file information in results (size, type, etc.)
+### additional file information
+- [ ] provide basic file information in results (size, type, etc.)
+
+### additional clue detection
 - [ ] URLs, emails, authors
 
 ### license detection

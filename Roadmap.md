@@ -2,7 +2,7 @@
 Features and improvements we are planning or working on:
 
 ### additional clues detection
-- [ ] basic file info in results (size, type, etc.)
+- [ ] basic file information in results (size, type, etc.)
 - [ ] URLs, emails, authors
 
 ### license detection
@@ -16,7 +16,7 @@ Features and improvements we are planning or working on:
 - [ ] streamline grammar
 
 ### speed!
-- [ ] speed up license detection indexing and scan, include caching
+- [ ] accelerate license detection indexing and scanning; include caching
 - [ ] scan using multiple processes to speed up overall scan
 
 ### documentation
@@ -36,7 +36,7 @@ Features and improvements we are planning or working on:
 
 ### packaged code and dependencies support
 - [ ] common model for component data
-- [ ] Java Maven poms, Ivy, Graddle, etc.
+- [ ] Java Maven POM.XML files, Ivy, Graddle, etc.
 - [ ] RPMs
 - [ ] debs
 - [ ] Windows Nuget, PE

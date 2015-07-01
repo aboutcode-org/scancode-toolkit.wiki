@@ -16,7 +16,7 @@ ScanCode tries to address this issue by offering:
  * Your choice of JSON or HTML output for integration with other tools,
  * A simple HTML browser option for easy visualization of scan results,
  * Well-tested, easy to hack, and well-documented code, and
- * Release of the code and reference data under friendly licenses (Apache 2.0 and CC-BY-1.0)
+ * Release of the code and reference data under attribution licenses (Apache 2.0 and CC-BY-1.0)
 
 
 **What does ScanCode Toolkit do?**

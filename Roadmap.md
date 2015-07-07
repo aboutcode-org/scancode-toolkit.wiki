@@ -23,7 +23,7 @@ Features and improvements we are planning or working on:
 
 ### documentation
 - [ ] integration in a build/CI loop
-- [ ] end to end analysis of a codebase
+- [ ] end to end guide to analyze a codebase
 
 ### core features
 - [ ] transparent archive extraction
@@ -48,6 +48,8 @@ Features and improvements we are planning or working on:
 - [ ] Go
 - [ ] PHP
 - [ ] AboutCode
+- [ ] other Linux distro packages
+- [ ] Docker images
 
 ### source code support
 - [ ] symbols
@@ -57,9 +59,9 @@ Features and improvements we are planning or working on:
 ### compiled code support
 - [ ] ELFs
 - [ ] Java byte code
-- [ ] Windowss PE
+- [ ] Windows PE
 - [ ] Mach-O
-
+- [ ] Dalvik/dex
 
 #Completed features
 
@@ -67,6 +69,7 @@ Features and improvements we are planning or working on:
 
 - [x] exact license detection
 - [x] copyright detection
+- [x] archive extraction
 - [x] simple command line with outputs in:
  - [x] JSON
  - [x] plain HTML tables, also usable in a spreadsheet 

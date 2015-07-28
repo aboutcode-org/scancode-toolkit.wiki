@@ -43,7 +43,7 @@ These missing Pypi dependencies either where never published on Pypi by their re
 If you are interested to use ScanCode as a library, please say so in a comment on https://github.com/nexB/scancode-toolkit/issues/24
 
 ###To cut a release:###
- * bump the version in:
+ * run `bumpversion` with `major`, ``minor` or `patch`  to bump the version in:
   * `src/scancode/__init__.py`
   * `setup.py`
   * Update the CHANGELOG.rst
@@ -51,6 +51,6 @@ If you are interested to use ScanCode as a library, please say so in a comment o
  * draft a new release in GitHub, using the previous release blurb as a base. Highlight new and noteworthy changes from the CHANGELOG.rst.
  * run `etc/release/release.sh` locally. 
  * upload the release archives created in the `dist/` directory to the GitHub release page.
- * save the release as a draft.
+ * save the release as a draft. Use the previous release notes to create notes in the same style. Ensure that the link to thirdparty source code is present.
  * test the downloads.
  * publish the release.

@@ -2,6 +2,7 @@
 Features and improvements we are planning or working on:
 
 ## next release ##
+
 ### additional file information
 - [ ] provide basic file information in results (size, type, etc.)
 
@@ -10,7 +11,8 @@ Features and improvements we are planning or working on:
 - [ ] basic support for common packages format
 
 
-## beyond ##
+## Beyond ##
+
 ### additional clue detection
 - [ ] URLs, emails, authors
 

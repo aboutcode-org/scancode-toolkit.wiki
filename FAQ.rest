@@ -1,0 +1,43 @@
+Can you add/define a new license in ScanCode?
+=============================================
+Yes, just add a `xxx.LICENSE` file with the license text and a small `xxx.yml` file with the license "metadata" in YAML format in the `src/licensedcode/data/license` directory and you are done.
+
+Select `xxx` to be a new unique license key for your new license. Unique means: it does not already exist in the data/license directory.
+
+Use the many existing .yml files as examples as in  https://github.com/nexB/scancode-toolkit/tree/master/src/licensedcode/data/licenses
+
+By adding only this two simple files, your new license can be detected immediately.
+
+For more comprehensive instructions see:
+https://github.com/nexB/scancode-toolkit/blob/master/README.rst#how-to-add-a-new-license-for-detection
+
+Can you add a regexp to detect this new license?
+================================================
+First there is no need to add a regexp to detect a license. The license text is used for detection first.
+Then for improved detection, we do not use regexp but simpler license rules that are plain text examples of a license mention in addition to the full license text.
+
+Just add a `yyy.RULE` file with the license example and a `yyy.yml` file with the license key that should be detected in a small rule "metadata" in YAML format  in the `src/licensedcode/data/rule` and you are done. You need to have a corresponding license key created first of course, see above.
+
+Select `yyy` to be a unique name prefix for your new rule. By convention we like to use the detected license keys in the file name.
+
+Use the many existing .yml files as examples as in https://github.com/nexB/scancode-toolkit/tree/master/src/licensedcode/data/rules
+
+By adding only this two simple files, your new rule is available immediately for improved license detection.
+
+For more comprehensive instructions including pattern-like rules using "gaps" in text see:
+https://github.com/nexB/scancode-toolkit/blob/master/README.rst#how-to-add-a-new-license-detection-rule
+
+Also a test can be added for verification using the same approach: a file to test and a .yml containing the license key that are expected to be found when scanning.
+
+See https://github.com/nexB/scancode-toolkit/tree/master/tests/licensedcode/data/licenses 
+
+Can you filter for this new license on the summary page?
+========================================================
+Yes, when you create an html-app output with `scancode --format=html-app ....` you can search, sort and filter based on the license name or key or category or anything else, using the search box.
+
+You can see that search box here: https://github.com/nexB/scancode-toolkit/blob/master/samples/screenshot.png
+
+Can licenses be synchronized with the DejaCode license library?
+===========================================================
+The license keys are the same that are used in DejaCode. They are kept in sync by hand in the short term.
+There is also a ticket to automate that sync with DejaCode and possibly other sources. See https://github.com/nexB/scancode-toolkit/issues/41

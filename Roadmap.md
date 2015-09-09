@@ -1,7 +1,6 @@
-## Roadmap
 Features and improvements we are planning or working on:
 
-## next release ##
+## Next release ##
 
 ### additional file information
 - [ ] provide basic file information in results (size, type, etc.)
@@ -10,6 +9,24 @@ Features and improvements we are planning or working on:
 - [ ] common model for component data
 - [ ] basic support for common packages format
 
+## Release after next ##
+
+### packaged code metadata details scans
+- [ ] Java Maven POM
+- [ ] RPMs
+- [ ] Windows Nuget, PE
+- [ ] RubyGems
+- [ ] npm
+- [ ] Python
+
+### license detection
+- [ ] approximate license detection
+- [ ] unknown license detection
+
+- [ ] minimal GUI
+- [ ] demo web site
+
+
 
 ## Beyond ##
 
@@ -17,8 +34,6 @@ Features and improvements we are planning or working on:
 - [ ] URLs, emails, authors
 
 ### license detection
-- [ ] approximate license detection
-- [ ] unknown license detection
 - [ ] sync with external sources (DejaCode, SPDX, etc.)
 - [ ] web ui for easier license rules contribution
 
@@ -42,11 +57,8 @@ Features and improvements we are planning or working on:
 
 ### packaging
 - [ ] simpler installation, automated installer
-- [ ] minimal GUI
-- [ ] demo web site
 
 ### packaged code and dependencies support
-- [ ] common model for component data
 - [ ] Java Maven POM.XML files, Ivy, Graddle, etc.
 - [ ] RPMs
 - [ ] debs

@@ -1,13 +1,13 @@
 Features and improvements we are planning or working on:
 
-## Next release ##
+## Next release 1.4.x ##
 
 ### additional file information
-- [ ] provide basic file information in results (size, type, etc.)
+- [x] provide basic file information in results (size, type, etc.)
 
 ### packaged code and dependencies support
-- [ ] common model for component data
-- [ ] basic support for common packages format
+- [x] common model for component data
+- [x] basic support for common packages format
 
 ## Release after next ##
 

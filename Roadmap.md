@@ -23,6 +23,7 @@ Features and improvements we are planning or working on:
 - [ ] approximate license detection
 - [ ] unknown license detection
 
+### UI
 - [ ] minimal GUI
 - [ ] demo web site
 

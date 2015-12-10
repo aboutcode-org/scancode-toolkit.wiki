@@ -1,5 +1,3 @@
-Features and improvements we are planning or working on:
-
 # Next release
 
 

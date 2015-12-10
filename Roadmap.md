@@ -1,6 +1,7 @@
 Features and improvements we are planning or working on:
 
-## Next release  ##
+# Next release
+
 
 ### license detection
 - [ ] approximate license detection
@@ -12,8 +13,10 @@ Features and improvements we are planning or working on:
 ### UI
 - [ ] improved scans GUI
 
+***
 
-## Other work in progress  ##
+# Other work in progress
+
 ### UI
 - [ ] Enhanced scan results navigation
 - [ ] ScanCode server
@@ -33,8 +36,11 @@ Features and improvements we are planning or working on:
 - [ ] accelerate license detection indexing and scanning; include caching
 - [ ] scan using multiple processes to speed up overall scan
 
+***
 
-## Beyond ##
+
+# Beyond
+
 
 ### packaged code metadata details scans
 - [ ] Python
@@ -109,6 +115,8 @@ Features and improvements we are planning or working on:
 - [ ] Windows PE : parsing complete
 - [ ] Mach-O : parsing complete
 - [ ] Dalvik/dex
+
+***
 
 # Completed features
 - [x] exact license detection

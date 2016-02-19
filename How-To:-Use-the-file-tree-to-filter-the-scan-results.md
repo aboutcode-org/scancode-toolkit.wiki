@@ -10,7 +10,7 @@ To filter the results shown in either the table or summary views, you can select
 [[https://github.com/nexB/scancode-toolkit/wiki/scancode-toolkit-filter-zlib.png]]
 
 
-Similarly, for the Summary tabs, if the JGroups directory is selected then only the Licenses detected for files within the JGroups directory will be shown in the License Summary chart.
+Similarly, for the Summary tabs, if the **JGroups** directory is selected then only the Licenses detected for files within the **JGroups** directory will be shown in the License Summary chart.
 
 [[https://github.com/nexB/scancode-toolkit/wiki/scancode-toolkit-filter-chart.png]]
 

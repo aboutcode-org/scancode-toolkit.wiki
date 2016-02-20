@@ -32,8 +32,13 @@ Scan the ```samples``` directory and save the scan results to an HTML app file f
 
     ./scancode --format html-app samples scancode_result.html
 
+[[https://github.com/nexB/scancode-toolkit/wiki/scancode-toolkit-file-tree.png]]
+
 ## Static html output
 
 Scan the ```samples``` directory for licenses and copyrights and save the scan results to an HTML file.  When the scan is done, open ```samples.html``` in your web browser.
 
     ./scancode --format html samples samples.html
+
+
+[[https://github.com/nexB/scancode-toolkit/wiki/scancode-toolkit-static-html1]] [[https://github.com/nexB/scancode-toolkit/wiki/scancode-toolkit-static-html2]]

@@ -23,6 +23,10 @@ Scan the ```samples``` directory and save the scan to a JSON file:
 
     ./scancode --format json samples samples.json
 
+
+[[https://github.com/nexB/scancode-toolkit/wiki/scancode-toolkit-json-output.png]]
+
+
 ## Dynamic html output
 Scan the ```samples``` directory and save the scan results to an HTML app file for interactive scan results navigation. When the scan is done, open ```scancode_result.html``` in your web browser. Note that additional app files are saved in a directory named ```scancode_result_files```.
 

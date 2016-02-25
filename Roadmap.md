@@ -6,10 +6,14 @@
 - [ ] unknown license detection
 
 ### additional clue detection
-- [ ] URLs, emails, authors : completed except for exposing the feature in outputs
+- [x] URLs, emails, authors 
 
 ### UI
 - [ ] improved scans GUI
+-  [x] License summary
+-  [x] Copyright summary
+-  [ ] built-in help
+
 
 ***
 
@@ -22,10 +26,10 @@
 ### packaged code metadata details scans
 - [ ] Java Maven POM : parsing complete
 - [ ] RPMs : parsing complete
-- [ ] Windows Nuget, PE : parsing complete
-- [ ] RubyGems : parsing complete
-- [ ] npm : parsing complete
 - [ ] Docker images : parsing complete
+- [ ] npm : parsing complete
+- [ ] RubyGems : parsing complete
+- [ ] Windows Nuget, PE : parsing complete
 
 ### additional file information
 - [ ] File classification
@@ -44,7 +48,7 @@
 - [ ] Python
 - [ ] CRAN
 - [ ] Debian
-
+- [ ] Plain packages
 
 ### license detection
 - [ ] sync with external sources (DejaCode, SPDX, etc.)
@@ -65,7 +69,7 @@
 ### CI integration
  - [ ] Plugins for CI (Jenkins, etc)
  - [ ] Integration for CI (Travis, Appveyor, Drone, etc)
- - [ ] Integration for Github, Bitbucket
+ - [ ] Integration / webhooks for Github, Bitbucket
 
 ### Package mining and matching
 - [ ] exact matching
@@ -79,11 +83,12 @@
 - [ ] Crypto code detection
 
 ### core features
-- [ ] transparent archive extraction
+- [ ] transparent archive extraction (as opposed to on-demand with `extractcode`)
 - [ ] support scan pipelines to organize more complex scans
-- [ ] .scancode configuration file for exclusions, defaults, etc
+- [ ] .scancode configuration file for exclusions, defaults, scan failure conditions, etc.
 - [ ] scan baselining, delta scan and failure conditions (such as license change, etc)
 - [ ] dedupe and similarities to avoid re-scanning
+- [ ] logging
 
 ### packaging
 - [ ] simpler installation, automated installer

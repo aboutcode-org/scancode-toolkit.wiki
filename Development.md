@@ -47,7 +47,17 @@ If you are interested to use ScanCode as a library, please say so in a comment o
   * `src/scancode/__init__.py`
   * `setup.py`
   * Update the CHANGELOG.rst
+ * commit changes and push changes to develop:
+  * `git commit -m "commit message"`
+  * `git push --set-upstream origin develop`
  * merge develop branch in master and tag the release.
+
+  * `git checkout master`
+  * `git merge develop`
+  * `git tag -a v1.6.1 -m "version 1.6.1"`
+  * `git push --set-upstream origin master`
+  * `git push --set-upstream origin v1.6.1`  
+
  * draft a new release in GitHub, using the previous release blurb as a base. Highlight new and noteworthy changes from the CHANGELOG.rst.
  * run `etc/release/release.sh` locally. 
  * upload the release archives created in the `dist/` directory to the GitHub release page.

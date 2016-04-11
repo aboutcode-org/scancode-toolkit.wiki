@@ -1,18 +1,24 @@
+
+# Legend
+
+:white_check_mark: | completed | :clock1030: | In progress | :white_large_square: | Planned, not started
+-------------------|-----------|-------------|-------------|----------------------|----------------------
+
 # Next release
 
 
 ### license detection
-- [ ] approximate license detection
-- [ ] unknown license detection
+- :clock1030: approximate license detection
+- :clock1030: unknown license detection
 
 ### additional clue detection
-- [x] URLs, emails, authors 
+- :white_check_mark: URLs, emails, authors 
 
 ### UI
-- [ ] improved scans GUI
--  [x] License summary
--  [x] Copyright summary
--  [ ] built-in help
+- :clock1030: improved scans GUI
+ -  :white_check_mark: License summary
+ -  :white_check_mark: Copyright summary
+-  :white_large_square: built-in help
 
 
 ***
@@ -20,23 +26,23 @@
 # Other work in progress
 
 ### UI
-- [ ] Enhanced scan results navigation
-- [ ] ScanCode server
+- :white_large_square: Enhanced scan results navigation
+- :clock1030: ScanCode server
 
 ### packaged code metadata details scans
-- [ ] Java Maven POM : parsing complete
-- [ ] RPMs : parsing complete
-- [ ] Docker images : parsing complete
-- [ ] npm : parsing complete
-- [ ] RubyGems : parsing complete
-- [ ] Windows Nuget, PE : parsing complete
+- :clock1030: Java Maven POM : parsing complete
+- :clock1030: RPMs : parsing complete
+- :clock1030: Docker images : parsing complete
+- :clock1030: npm : parsing complete
+- :clock1030: RubyGems : parsing complete
+- :clock1030: Windows Nuget, PE : parsing complete
 
 ### additional file information
-- [ ] File classification
+- :white_large_square:  File classification
 
 ### speed!
-- [ ] accelerate license detection indexing and scanning; include caching
-- [ ] scan using multiple processes to speed up overall scan
+- :clock1030: accelerate license detection indexing and scanning; include caching
+- :clock1030: scan using multiple processes to speed up overall scan
 
 ***
 
@@ -45,93 +51,93 @@
 
 
 ### packaged code metadata details scans
-- [ ] Python
-- [ ] CRAN
-- [ ] Debian
-- [ ] Plain packages
+- :clock1030: Python
+- :clock1030: CRAN
+- :clock1030: Debian
+- :white_large_square:  Plain packages
 
 ### license detection
-- [ ] sync with external sources (DejaCode, SPDX, etc.)
-- [ ] web ui for easier license rules contribution
+- :clock1030: sync with external sources (DejaCode, SPDX, etc.)
+- :white_large_square:  web ui for easier license rules contribution
 
 ### copyrights
-- [ ] improved detected lines range
-- [ ] streamline grammar
-- [ ] normalized holders and authors for summarization
+- :white_large_square: improved detected lines range
+- :white_large_square: streamline grammar
+- :white_large_square: normalized holders and authors for summarization
 
 
 ### documentation
-- [ ] integration in a build/CI loop
-- [ ] end to end guide to analyze a codebase
-- [ ] hacking guides
+- :white_large_square:  integration in a build/CI loop
+- :white_large_square:  end to end guide to analyze a codebase
+- :white_large_square:  hacking guides
 
 
 ### CI integration
- - [ ] Plugins for CI (Jenkins, etc)
- - [ ] Integration for CI (Travis, Appveyor, Drone, etc)
- - [ ] Integration / webhooks for Github, Bitbucket
+ - :white_large_square:  Plugins for CI (Jenkins, etc)
+ - :white_large_square:  Integration for CI (Travis, Appveyor, Drone, etc)
+ - :clock1030:  Integration / webhooks for Github, Bitbucket
 
 ### Package mining and matching
-- [ ] exact matching
-- [ ] attribute-based matching
-- [ ] fuzzy matching
-- [ ] peer-reviewed meta packages repo
-- [ ] basic mining of package repositories
-- [ ] NVD and CVE lookups
+- :clock1030: exact matching
+- :clock1030: attribute-based matching
+- :clock1030: fuzzy matching
+- :white_large_square:  peer-reviewed meta packages repo
+- :white_large_square:  basic mining of package repositories
+- :white_large_square:  NVD and CVE lookups
 
 ### Misc
-- [ ] Crypto code detection
+- :white_large_square:  Crypto code detection
 
 ### core features
-- [ ] transparent archive extraction (as opposed to on-demand with `extractcode`)
-- [ ] support scan pipelines to organize more complex scans
-- [ ] .scancode configuration file for exclusions, defaults, scan failure conditions, etc.
-- [ ] scan baselining, delta scan and failure conditions (such as license change, etc)
-- [ ] dedupe and similarities to avoid re-scanning
-- [ ] logging
+- :white_large_square:  transparent archive extraction (as opposed to on-demand with `extractcode`)
+- :white_large_square:  support scan pipelines to organize more complex scans
+- :clock1030: .scancode configuration file for exclusions, defaults, scan failure conditions, etc.
+- :clock1030: scan baselining, delta scan and failure conditions (such as license change, etc)
+- :clock1030: dedupe and similarities to avoid re-scanning
+- :white_large_square:  logging
 
 ### packaging
-- [ ] simpler installation, automated installer
+- :white_large_square:  simpler installation, automated installer
 
 ### packaged code and dependencies support
-- [ ] Java Maven POM.XML files, Ivy, Graddle, etc.
-- [ ] RPMs
-- [ ] debs
-- [ ] Windows Nuget, PE
-- [ ] Gems
-- [ ] Perl, CPAN
-- [ ] npm and other JavaScript (jspm, bower, etc.)
-- [ ] Python
-- [ ] Go : parsing complete for Godep
-- [ ] PHP
-- [ ] AboutCode
-- [ ] other Linux distro packages
+- :clock1030: Java Maven POM.XML files, Ivy, Graddle, etc.
+- :clock1030: RPMs
+- :clock1030: debs
+- :clock1030: Windows Nuget, PE
+- :clock1030: Gems
+- :white_large_square: Perl, CPAN
+- :clock1030: npm and other JavaScript (jspm, bower, etc.)
+- :clock1030: Python
+- :clock1030: Go : parsing complete for Godep
+- :white_large_square: PHP
+- :white_large_square: AboutCode
+- :white_large_square: other Linux distro packages
 
 ### source code support
-- [ ] symbols : parsing complete
-- [ ] metrics 
-- [ ] classification
+- :clock1030: symbols : parsing complete
+- :clock1030: metrics 
+- :white_large_square: classification
 
 ### compiled code support
-- [ ] ELFs : parsing complete
-- [ ] Java byte code : parsing complete
-- [ ] Windows PE : parsing complete
-- [ ] Mach-O : parsing complete
-- [ ] Dalvik/dex
+- :clock1030: ELFs : parsing complete
+- :clock1030: Java byte code : parsing complete
+- :clock1030: Windows PE : parsing complete
+- :clock1030: Mach-O : parsing complete
+- :white_large_square: Dalvik/dex
 
 ***
 
 # Completed features
-- [x] exact license detection
-- [x] copyright detection
-- [x] archive extraction
-- [x] simple command line with outputs in:
- - [x] JSON
- - [x] plain HTML tables, also usable in a spreadsheet 
- - [x] fancy HTML 'app' with a file tree navigation, and scan results filtering, search and sorting
-- [x] provide basic file information in results (size, type, etc.)
-- [x] common model for packages data
-- [x] basic support for common packages format
-- [x] scan summaries
+- :white_check_mark: exact license detection
+- :white_check_mark: copyright detection
+- :white_check_mark: archive extraction with `extractcode`
+- :white_check_mark: simple command line with outputs in:
+ - :white_check_mark: JSON
+ - :white_check_mark: plain HTML tables, also usable in a spreadsheet 
+ - :white_check_mark: fancy HTML 'app' with a file tree navigation, and scan results filtering, search and sorting
+- :white_check_mark: provide basic file information in results (size, type, etc.)
+- :white_check_mark: common model for packages data
+- :white_check_mark: basic support for common packages format
+- :white_check_mark: scan summaries
 
 

@@ -8,17 +8,20 @@
 
 
 ### license detection
-- :clock1030: approximate license detection
-- :clock1030: unknown license detection
+- :white_check_mark: approximate license detection
+- :white_check_mark: unknown license detection
 
 ### additional clue detection
 - :white_check_mark: URLs, emails, authors 
 
 ### UI
-- :clock1030: improved scans GUI
+- :white_check_mark: improved scans GUI now its own project: https://github.com/nexB/aboutcode-manager 
  -  :white_check_mark: License summary
  -  :white_check_mark: Copyright summary
 -  :white_large_square: built-in help
+
+### Other
+- Data exchange :white_check_mark: conversion of scan results to CSV: https://github.com/nexB/scancode-toolkit/blob/bfb8e0037ffa983913f0739cc8fcdb2521e58077/etc/scripts/json2csv.py
 
 
 ***
@@ -26,7 +29,7 @@
 # Other work in progress
 
 ### UI
-- :white_large_square: Enhanced scan results navigation
+- :white_check_mark: Enhanced scan results navigation: Spawned as its own project: https://github.com/nexB/aboutcode-manager 
 - :clock1030: ScanCode server
 
 ### packaged code metadata details scans
@@ -41,7 +44,7 @@
 - :white_large_square:  File classification
 
 ### speed!
-- :clock1030: accelerate license detection indexing and scanning; include caching
+- :white_check_mark:  accelerate license detection indexing and scanning; include caching
 - :clock1030: scan using multiple processes to speed up overall scan
 
 ***
@@ -88,6 +91,10 @@
 ### Misc
 - :white_large_square:  Crypto code detection
 
+### Data exchange
+- :clock1030: native support for ABC Data
+- :white_large_square:  SPDX data conversion #338
+
 ### core features
 - :white_large_square:  transparent archive extraction (as opposed to on-demand with `extractcode`)
 - :white_large_square:  support scan pipelines to organize more complex scans
@@ -109,8 +116,9 @@
 - :clock1030: npm and other JavaScript (jspm, bower, etc.)
 - :clock1030: Python
 - :clock1030: Go : parsing complete for Godep
+- :clock1030: Docker images
 - :white_large_square: PHP
-- :white_large_square: AboutCode
+- :white_large_square: AttributeCode and ABC Data
 - :white_large_square: other Linux distro packages
 
 ### source code support
@@ -139,5 +147,6 @@
 - :white_check_mark: common model for packages data
 - :white_check_mark: basic support for common packages format
 - :white_check_mark: scan summaries
+- :white_check_mark: improved scans GUI now as its own project: https://github.com/nexB/aboutcode-manager 
 
 

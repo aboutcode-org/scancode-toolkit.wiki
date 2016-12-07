@@ -46,6 +46,7 @@
 - :white_check_mark: npm : parsing complete
 - :clock1030: RubyGems : parsing complete
 - :clock1030: Windows Nuget, PE : parsing complete
+- :white_large_square: PHP Composer
 
 ### license detection
 - :white_large_square: support and detect license expressions

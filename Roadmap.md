@@ -22,6 +22,13 @@
 
 ### Other
 - Data exchange :white_check_mark: conversion of scan results to CSV: https://github.com/nexB/scancode-toolkit/blob/bfb8e0037ffa983913f0739cc8fcdb2521e58077/etc/scripts/json2csv.py
+- :white_check_mark: improved error handling, verbose and diagnostic output
+
+
+### speed! and controlled resources usage
+- :white_check_mark:  accelerate license detection indexing and scanning; include caching
+- :white_check_mark: scan using multiple processes to speed up overall scan
+- :white_check_mark: cache per-file scan to disk and stream final results
 
 
 ***
@@ -36,22 +43,22 @@
 - :clock1030: Java Maven POM : parsing complete
 - :clock1030: RPMs : parsing complete
 - :clock1030: Docker images : parsing complete
-- :clock1030: npm : parsing complete
+- :white_check_mark: npm : parsing complete
 - :clock1030: RubyGems : parsing complete
 - :clock1030: Windows Nuget, PE : parsing complete
 
+### license detection
+- :white_large_square: support and detect license expressions
+
 ### additional file information
-- :white_large_square:  File classification
-
-### speed!
-- :white_check_mark:  accelerate license detection indexing and scanning; include caching
-- :clock1030: scan using multiple processes to speed up overall scan
-
+- :clock1030:  File classification. For now, flags are returned with each file.
 ***
 
 
 # Beyond
 
+### Scan summarization
+- :white_large_square: summarize and aggregate data
 
 ### packaged code metadata details scans
 - :clock1030: Python
@@ -73,7 +80,6 @@
 - :white_large_square:  integration in a build/CI loop
 - :white_large_square:  end to end guide to analyze a codebase
 - :white_large_square:  hacking guides
-
 
 ### CI integration
  - :white_large_square:  Plugins for CI (Jenkins, etc)
@@ -100,7 +106,7 @@
 - :white_large_square:  support scan pipelines to organize more complex scans
 - :clock1030: .scancode configuration file for exclusions, defaults, scan failure conditions, etc.
 - :clock1030: scan baselining, delta scan and failure conditions (such as license change, etc)
-- :clock1030: dedupe and similarities to avoid re-scanning
+- :clock1030: dedupe and similarities to avoid re-scanning. For now identical files are scanned only once.
 - :white_large_square:  logging
 
 ### packaging
@@ -148,5 +154,4 @@
 - :white_check_mark: basic support for common packages format
 - :white_check_mark: scan summaries
 - :white_check_mark: improved scans GUI now as its own project: https://github.com/nexB/aboutcode-manager 
-
 

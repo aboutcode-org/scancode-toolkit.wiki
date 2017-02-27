@@ -49,7 +49,10 @@
 - :white_large_square: PHP Composer
 
 ### license detection
-- :white_large_square: support and detect license expressions
+- :clock1030: support and detect license expressions
+- :clock1030: support and detect composite licenses
+- :clock1030: move licenses data set to external separate repository
+
 
 ### additional file information
 - :clock1030:  File classification. For now, flags are returned with each file.
@@ -73,7 +76,7 @@
 
 ### copyrights
 - :white_large_square: improved detected lines range
-- :white_large_square: streamline grammar
+- :white_large_square: streamline grammar of copyright parser
 - :white_large_square: normalized holders and authors for summarization
 
 
@@ -119,13 +122,13 @@
 - :clock1030: debs
 - :clock1030: Windows Nuget, PE
 - :clock1030: Gems
-- :white_large_square: Perl, CPAN
+- :clock1030: Perl, CPAN
 - :clock1030: npm and other JavaScript (jspm, bower, etc.)
 - :clock1030: Python
 - :clock1030: Go : parsing complete for Godep
 - :clock1030: Docker images
-- :white_large_square: PHP
-- :white_large_square: AttributeCode and ABC Data
+- :clock1030: PHP
+- :clock1030: AttributeCode and ABC Data
 - :white_large_square: other Linux distro packages
 
 ### source code support
@@ -147,7 +150,7 @@
 - :white_check_mark: copyright detection
 - :white_check_mark: archive extraction with `extractcode`
 - :white_check_mark: simple command line with outputs in:
- - :white_check_mark: JSON
+ - :white_check_mark: JSON compact and pretty
  - :white_check_mark: plain HTML tables, also usable in a spreadsheet 
  - :white_check_mark: fancy HTML 'app' with a file tree navigation, and scan results filtering, search and sorting
 - :white_check_mark: provide basic file information in results (size, type, etc.)
@@ -155,4 +158,7 @@
 - :white_check_mark: basic support for common packages format
 - :white_check_mark: scan summaries
 - :white_check_mark: improved scans GUI now as its own project: https://github.com/nexB/aboutcode-manager 
+- :white_check_mark: multithreaded scans with timeout and memory quota
+- :white_check_mark: SPDX output
+
 

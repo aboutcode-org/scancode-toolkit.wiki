@@ -32,7 +32,7 @@ Earlier unreleased versions of ScanCode where using `buildout` to install and co
 The `etc/configure.py` scriptdoes all this (even though not all of its capabilities are used here yet). 
 
 ###ScanCode requirements and third-party Python libraries###
-In a somewhat unconventional way, all the required libraries are vendored aka. copied in the repo itself in the thirdparty/ directory. If ScanCode were only a library if would not make sense. But its is first an application and having a well defined frozen set of dependencies is important for apps.
+In a somewhat unconventional way, all the required libraries are vendored aka. copied in the repo itself in the thirdparty/ directory. If ScanCode were only a library it would not make sense. But its is first an application and having a well defined frozen set of dependencies is important for apps.
 The benefit of this approach (combined with the `configure` script) means that a mere checkout of the repository contains __everything__ needed to run ScanCode except for a Python interpreter.
 
 ###Using ScanCode as a Python library###

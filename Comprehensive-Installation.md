@@ -22,17 +22,17 @@ ScanCode needs a Python 2.7 interpreter.
                                                                                              
 - **On Linux**:                                                                              
                                                                                              
-  Use your package manager to install `python2.7`.                                           
-  If Python 2.7 is not available from your package manager, you must compile it from sources.
+Use your package manager to install `python2.7`.                                           
+If Python 2.7 is not available from your package manager, you must compile it from sources.
                                                                                              
-  For instance, visit https://github.com/dejacode/about-code-tool/wiki/BuildingPython27OnCentos6
-  for instructions to compile Python from sources on Centos.                                 
+For instance, visit https://github.com/dejacode/about-code-tool/wiki/BuildingPython27OnCentos6
+for instructions to compile Python from sources on Centos.                                 
                                                                                              
   * On Ubuntu 16.04 and later, you will need to install these packages first: ``python-dev bzip2 xz-utils zlib1g libxml2-dev libxslt1-dev``
   * On most Debian/Ubuntu distros, you will need to install these packages first: ``python-dev libbz2 xzutils zlib1g libxml2-dev libxslt1-dev``
 * On Debian 8 (Jessie), you will need to install these packages first: ``python-dev libbz2-1.0 xz-utils zlib1g libxml2-dev libxslt1-dev``
-  * On RPM-based distros, you will need to install these packages first: ``python-devel zlib bzip2-libs xz-libs libxml2-devel libxslt-devel``
-                                                                                             
+* On RPM-based distros, you will need to install these packages first: ``python-devel zlib bzip2-libs xz-libs libxml2-devel libxslt-devel``
+
 - **On Windows**:                                                                            
                                                                                              
   Use the Python 2.7 32-bit (e.g. the Windows x86 MSI installer) for X86 regardless of whether you run Windows

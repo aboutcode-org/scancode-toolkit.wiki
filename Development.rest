@@ -1,4 +1,5 @@
 ###Development###
+
 See CONTRIBUTING.rst for details:
 https://github.com/nexB/scancode-toolkit/blob/master/CONTRIBUTING.rst
 

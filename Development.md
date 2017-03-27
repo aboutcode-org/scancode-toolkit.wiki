@@ -25,7 +25,7 @@ We write tests, a lot of tests, thousands of tests. Several tests are data-drive
 
 When finding bugs or adding new features, we add tests. See existing test code for examples.
 
-###pip requirements and the configure script
+### pip requirements and the configure script
 
 ScanCode use the `configure`/`configure.bat` and `etc/configure.py` scripts to run install a virtualenv, install pip requirements and more in a self-contained way that require no network connectivity.
 
@@ -33,11 +33,11 @@ Earlier unreleased versions of ScanCode where using `buildout` to install and co
 
 The `etc/configure.py` scriptdoes all this (even though not all of its capabilities are used here yet). 
 
-###ScanCode requirements and third-party Python libraries###
+### ScanCode requirements and third-party Python libraries
 In a somewhat unconventional way, all the required libraries are vendored aka. copied in the repo itself in the thirdparty/ directory. If ScanCode were only a library it would not make sense. But its is first an application and having a well defined frozen set of dependencies is important for apps.
 The benefit of this approach (combined with the `configure` script) means that a mere checkout of the repository contains __everything__ needed to run ScanCode except for a Python interpreter.
 
-###Using ScanCode as a Python library
+### Using ScanCode as a Python library
 
 ScanCode can be used alright as a Python library .. BUT even though `scancode-toolkit` can be built as a Python wheel, all its dependencies are not yet available as in Pypi. You will have to wait for this (or help with the packaging of missing Pypi dependencies). 
 

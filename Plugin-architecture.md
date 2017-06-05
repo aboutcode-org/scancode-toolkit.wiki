@@ -13,7 +13,7 @@ E.g Plugins to add more options for the scan, maybe to ignore certain files or a
 
 E.g Plugins for output deduction, formatting or converting output to other formats (such as json, spdx, csv, xml, etc.)
 
-Upside of building a pluggable system would be to allow easier additions and rare modifications to code, without having to really fiddle around with core codebase. This will also allows a level of abstraction between the plugins and scancode so that any erroneous plugin would not affect the functioning of scancode as a whole.
+Upside of building a pluggable system would be to allow easier additions and rare modifications to code, without having to really fiddle around with core codebase. This will also provide a level of abstraction between the plugins and scancode so that any erroneous plugin would not affect the functioning of scancode as a whole.
  
 ### Description:
 

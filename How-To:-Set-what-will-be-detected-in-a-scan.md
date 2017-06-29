@@ -5,9 +5,9 @@ ScanCode allows you to scan a codebase for license, copyright and other interest
 | -c, --copyright | Scan for copyrights. [default]        |
 | -l, --license   | Scan for licenses. [default]          |
 | -p, --package   | Scan for packages. [default]          |
+| -i, --info      | Scan for files information. [default] |
 | --email         | Scan for emails.                      |
 | --url           | Scan for urls.                        |
-| -i, --info      | Scan for files information. [default] |
 
 The following examples will use the ```samples``` directory that is provided with the [ScanCode Toolkit code](https://github.com/nexB/scancode-toolkit/tree/master/samples). All examples will be saved in the html-app format, which is a dynamic, interactive html page. The other formats options are a JSON file and a static html file. See [How-To: Run a scan](https://github.com/nexB/scancode-toolkit/wiki/How-To:-Run-a-scan) for more information. 
 

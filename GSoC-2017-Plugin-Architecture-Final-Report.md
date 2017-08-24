@@ -4,7 +4,7 @@
 
 #### Goals:
 
-##### Pre-scan plugins: #697, #528
+##### Pre-scan plugins: #697, [#528][528]
  - [x] Add hooks for pre-scan plugins
  - [ ] Add pre-scan plugins 
    - [ ] Add pre-scan plugin for archive extraction
@@ -55,3 +55,8 @@
 
 #738 **Add a `Resource` class to hold all scanned info for a resource (i.e a file or a directory)**
  - Ongoing
+
+[528]: https://github.com/nexB/scancode-toolkit/issues/528
+[528]: https://github.com/nexB/scancode-toolkit/issues/528
+[528]: https://github.com/nexB/scancode-toolkit/issues/528
+[528]: https://github.com/nexB/scancode-toolkit/issues/528

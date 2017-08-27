@@ -61,7 +61,7 @@ If a plugin's option is passed by the user, then the '<class>' is instantiated w
 
 ### 4. Scan (proper):
 
-In this stage, the plugins are supposed to run **before** the scan starts and **after**. These plugins would have been used for
+In this stage, the plugins are supposed to run **before** the scan starts and **after** the `pre-scan` plugins are called. These plugins would have been used for
 
  - **adding or deleting scans**
  - **adding dependency scans (whose data could be used in other scans)**

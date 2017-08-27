@@ -27,7 +27,7 @@ In this stage, the plugins are supposed to run **after** the scanning is done. S
 
  - **summarization of scan outputs**  
     e.g A post-scan plugin for marking `is_source` to true for directories with ~90% of source files
- - **deducation of scan outputs**  
+ - **simplification of scan outputs**  
  	e.g The `--only-findings` option to return files or directories with findings for the requested scans. Files and directories without findings are omitted (not considering basic file information as findings)).  
     This option already existed, I just ported it to a post-scan plugin.
     

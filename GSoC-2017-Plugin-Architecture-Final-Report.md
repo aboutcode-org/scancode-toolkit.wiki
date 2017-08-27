@@ -83,7 +83,7 @@ This class would go on to eventually encapsulate the caching logic entirely. For
 - More complex post-scan plugins
 - Support plugins written in languages other than python
 
-**Additionally, all my commits can be found [here](https://github.com/nexB/scancode-toolkit/commits/develop?author=yashdsaraf)**
+**Additionally, all my commits can be found [here](https://github.com/nexB/scancode-toolkit/commits/develop?author=yashdsaraf)**.
 
 [528]: https://github.com/nexB/scancode-toolkit/issues/528
 [639]: https://github.com/nexB/scancode-toolkit/issues/639

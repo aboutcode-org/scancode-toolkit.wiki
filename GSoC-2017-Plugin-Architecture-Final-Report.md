@@ -57,7 +57,7 @@ Here, a plugin needs to add an entry in the `scancode_pre_scan` entry point in t
 
 The command line option for this plugin will be automatically created using the `<class>`'s doctring as its help text.  
 Since there isn't a single spot where `pre-scan` plugins can be plugged in, more methods to `PreScanPlugin` class can be added which can represent different hooks, say to add or delete a scan there might be a method called `process_scan`.  
-If a plugin's option is passed by the user, then the '<class>' is instantiated with the user input and its appropriate aforementioned methods are called.
+If a plugin's option is passed by the user, then the `<class>` is instantiated with the user input and its appropriate aforementioned methods are called.
 
 ### 4. Scan (proper):
 

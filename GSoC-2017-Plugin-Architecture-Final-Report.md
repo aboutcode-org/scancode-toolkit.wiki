@@ -1,5 +1,5 @@
 # Google Summer of Code 2017 - Final report
----
+
 ### **Project: Plugin architecture for ScanCode**
 **Yash D. Saraf  <[yashdsaraf@gmail.com](mailto:yashdsaraf@gmail.com)>**
 

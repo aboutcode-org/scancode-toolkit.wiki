@@ -145,15 +145,16 @@ The configure script creates an isolated Python virtual environment ready for
 development usage. Rerun ``configure`` or ``source bin/activate`` when opening            
 a new terminal. Rerun ``configure`` after a pull or a branch merge.                       
                                                                                           
-To run the all tests run this command. Be patient: there are thousands of tests! ::       
+To run the all tests run this command. Be patient: there are several thousand tests! ::       
                                                                                           
     py.test                                                                               
                                                                                           
 To run the tests faster on four processors in parallel run::                              
                                                                                           
-    py.test -n 4                                                                          
-                                                                                          
-                                                                                          
+    py.test -n 4
+
+See also https://github.com/nexB/scancode-toolkit/wiki/Development#running-tests for more details
+                                                                         
 More info:                                                                                
                                                                                           
 * Source code and license datasets are in the /src/ directory.                            

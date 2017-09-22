@@ -65,24 +65,26 @@ ScanCode can be used alright as a Python library and is available as as a Python
 
 ### Steps to cut a new release:
 
- * run `bumpversion` with `major`, `minor` or `patch`  to bump the version in:
+* run `bumpversion` with `major`, `minor` or `patch`  to bump the version in:
   * `src/scancode/__init__.py`
   * `setup.py`
   * Update the CHANGELOG.rst
- * commit changes and push changes to develop:
+
+* commit changes and push changes to develop:
   * `git commit -m "commit message"`
   * `git push --set-upstream origin develop`
- * merge develop branch in master and tag the release.
 
+* merge develop branch in master and tag the release.
   * `git checkout master`
   * `git merge develop`
   * `git tag -a v1.6.1 -m "version 1.6.1"`
   * `git push --set-upstream origin master`
   * `git push --set-upstream origin v1.6.1`  
 
- * draft a new release in GitHub, using the previous release blurb as a base. Highlight new and noteworthy changes from the CHANGELOG.rst.
- * run `etc/release/release.sh` locally. 
- * upload the release archives created in the `dist/` directory to the GitHub release page.
- * save the release as a draft. Use the previous release notes to create notes in the same style. Ensure that the link to thirdparty source code is present.
- * test the downloads.
- * publish the release on GitHub
+* draft a new release in GitHub, using the previous release blurb as a base. Highlight new and noteworthy changes from the CHANGELOG.rst.
+
+* run `etc/release/release.sh` locally. 
+* upload the release archives created in the `dist/` directory to the GitHub release page.
+* save the release as a draft. Use the previous release notes to create notes in the same style. Ensure that the link to thirdparty source code is present.
+* test the downloads.
+* publish the release on GitHub

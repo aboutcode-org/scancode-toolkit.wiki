@@ -63,7 +63,7 @@ The benefit of this approach (combined with the `configure` script) means that a
 
 ScanCode can be used alright as a Python library and is available as as a Python wheel in Pypi and installed with `pip install scancode-toolkit`. 
 
-###Steps to cut a new release:
+### Steps to cut a new release:
 
  * run `bumpversion` with `major`, ``minor` or `patch`  to bump the version in:
   * `src/scancode/__init__.py`

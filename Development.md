@@ -88,4 +88,4 @@ ScanCode can be used alright as a Python library and is available as as a Python
 * save the release as a draft. Use the previous release notes to create notes in the same style. Ensure that the link to thirdparty source code is present.
 * test the downloads.
 * publish the release on GitHub
-* then publish the released wheel on Pypi. For this you need your own Pypi credentials (and get authorized to publish Pypi release: ask @pombredanne) and you `twine` installed and configured. Run twine with `twine upload dist/<path to the built wheel>`
+* then publish the released wheel on Pypi. For this you need your own Pypi credentials (and get authorized to publish Pypi release: ask @pombredanne) and you need to have the `twine` package installed and configured. Run twine with `twine upload dist/<path to the built wheel>`

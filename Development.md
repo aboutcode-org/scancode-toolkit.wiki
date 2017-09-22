@@ -65,7 +65,7 @@ ScanCode can be used alright as a Python library and is available as as a Python
 
 ### Steps to cut a new release:
 
- * run `bumpversion` with `major`, ``minor` or `patch`  to bump the version in:
+ * run `bumpversion` with `major`, `minor` or `patch`  to bump the version in:
   * `src/scancode/__init__.py`
   * `setup.py`
   * Update the CHANGELOG.rst

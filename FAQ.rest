@@ -176,8 +176,8 @@ The license keys are the same that are used in DejaCode. They are kept in sync b
 There is also a ticket to automate that sync with DejaCode and possibly other sources. See https://github.com/nexB/scancode-toolkit/issues/41
 
 
-How is ScanCode different from licensecheck that's part of Debian devscripts?
-=============================================================================
+How is ScanCode different from licensecheck?
+============================================
 
 At a high level, ScanCode detects more licenses and copyrights than licensecheck does, reporting more details about the matches. It is likely slower.
 
@@ -189,6 +189,6 @@ In more details: ScanCode is Python app using a data-driven approach (as opposed
 
 - licenses and copyrights are detected in texts and binaries
 
-Debian's licensecheck (available here for reference: https://anonscm.debian.org/cgit/collab-maint/devscripts.git/ ) is a Perl script using hand-crafted regex patterns to find typical copyright statements and about 50 common licenses. There are about 50 license detection tests.
+Licensecheck (available here for reference: /https://metacpan.org/release/App-Licensecheck ) is a Perl script using hand-crafted regex patterns to find typical copyright statements and about 50 common licenses. There are about 50 license detection tests.
 
-A quick test using the HEAD of devscripts (in July 2015) shows that are several things not detected by licensecheck that are detected by ScanCode.
+A quick test (in July 2015, before a major refactoring but for this notice still valid) shows that are several things not detected by licensecheck that are detected by ScanCode.

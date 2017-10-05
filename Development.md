@@ -89,6 +89,8 @@ ScanCode can be used alright as a Python library and is available as as a Python
 * test the downloads.
 * publish the release on GitHub
 
-* then publish the released wheel on Pypi. For this you need your own Pypi credentials (and get authorized to publish Pypi release: ask @pombredanne) and you need to have the `twine` package installed and configured. Run twine with `twine upload dist/<path to the built wheel>`
+* then build and publish the released wheel on Pypi. For this you need your own Pypi credentials (and get authorized to publish Pypi release: ask @pombredanne) and you need to have the `twine` package installed and configured. 
+  * Build a `.whl` with `python setup.py bdist_wheel`
+  * Run twine with `twine upload dist/<path to the built wheel>`
   * Once uploaded check the published release at https://pypi.python.org/pypi/scancode-toolkit/
   * Then create a new fresh local virtualenv and test the wheel installation with: `pip install scancode-toolkit`

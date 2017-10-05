@@ -77,7 +77,7 @@ ScanCode can be used alright as a Python library and is available as as a Python
 * merge develop branch in master and tag the release.
   * `git checkout master`
   * `git merge develop`
-  * `git tag -a v1.6.1 -m "version 1.6.1"`
+  * `git tag -a v1.6.1 -m "Release v1.6.1"`
   * `git push --set-upstream origin master`
   * `git push --set-upstream origin v1.6.1`  
 

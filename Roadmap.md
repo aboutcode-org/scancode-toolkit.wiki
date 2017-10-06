@@ -22,7 +22,7 @@ This is a high level list of what we are working on and what is completed.
 - :white_large_square: Bower packages #654
 - :white_large_square: Python dependencies #653
 - :white_large_square: CRAN
-- :white_large_square: Plain packages
+- :white_check_mark: Plain packages
 - :white_large_square: other Java-related meta files (SBT,  Ivy, Gradle, etc.)
 - :white_large_square: Debian debs
 - :white_large_square: other JavaScript (jspm, etc.)
@@ -37,14 +37,15 @@ This is a high level list of what we are working on and what is completed.
 - :clock1030: sync with external sources (DejaCode, SPDX, etc.)
 
 ### Copyrights
-- :white_large_square: speed copyright detection
+- :white_large_square: speed up copyright detection
 - :white_large_square: improved detected lines range
 - :white_large_square: streamline grammar of copyright parser
 - :white_large_square: normalize holders and authors for summarization
 - :white_large_square: normalize and streamline results data format 
 
 ### Core features
-- :clock1030: plugins! (worked as part of the GSoC by @yadsharaf )
+- :white_check_mark: pre scan filtering (ignore binaries, etc) 
+- :white_check_mark: plugins! (worked as part of the GSoC by @yadsharaf )
 - :clock1030: support Python 3 #295
 - :clock1030: transparent archive extraction (as opposed to on-demand with `extractcode`)
 - :clock1030: .scancode configuration file for exclusions, defaults, scan failure conditions, etc.
@@ -75,7 +76,7 @@ This is a high level list of what we are working on and what is completed.
 ### Packaging
 - :white_large_square: simpler installation, automated installer
 - :white_large_square: distro-friendly packaging
-- :white_large_square: unbundle as libaries (commoncode, extractcode, etc)
+- :white_large_square: unbundle and package as multiple libaries (commoncode, extractcode, etc)
 
 ### Documentation
 - :white_large_square: integration in a build/CI loop

@@ -11,7 +11,7 @@ This is a high level list of what we are working on and what is completed.
 (see Completed features below)
 
 
-### Packages and dependencies
+### Packages manifests and dependencies parsers
 - :clock1030: Docker images base (as part of: https://github.com/pombredanne/conan ) #651
 - :clock1030: RubyGems base and dependencies #650 (code in https://github.com/nexB/scancode-toolkit-contrib/ )
 - :clock1030: Perl, CPAN (basic in https://github.com/nexB/scancode-toolkit-contrib/)
@@ -45,32 +45,33 @@ This is a high level list of what we are working on and what is completed.
 
 ### Core features
 - :white_check_mark: pre scan filtering (ignore binaries, etc) 
-- :white_check_mark: plugins! (worked as part of the GSoC by @yadsharaf )
+- :white_check_mark: pre/post/ouput plugins! (worked as part of the GSoC by @yadsharaf )
+- :white_large_square: scan plugins (e.g. plugins that run a scan to collect data)
 - :clock1030: support Python 3 #295
 - :clock1030: transparent archive extraction (as opposed to on-demand with `extractcode`)
-- :clock1030: .scancode configuration file for exclusions, defaults, scan failure conditions, etc.
+- :clock1030: scancode.yml configuration file for exclusions, defaults, scan failure conditions, etc.
 - :white_large_square: support scan pipelines and rules to organize more complex scans
-- :white_large_square: scan baselining, delta scan and failure conditions (such as license change, etc)
+- :white_large_square: scan baselining, delta scan and failure conditions (such as license change, etc) (will be spawned as its own DeltaCode project)
 - :white_large_square: dedupe and similarities to avoid re-scanning. For now only identical files are scanned only once.
-- :white_large_square: Improved logging
+- :white_large_square: Improved logging, tracing and error diagnostics
 - :clock1030: native support for ABC Data (See https://github.com/nexB/aboutcode/blob/master/aboutcode-data/README.rst )
 
 ### Classification, summarization and deduction
 - :clock1030:  File classification #426
-- :white_large_square: summarize and aggregate data #377
+- :white_large_square: summarize and aggregate data #377 ... only at the package level
 
-### Source code support
+### Source code support (some will be spawned as their own tool)
 - :clock1030: symbols : parsing complete in https://github.com/nexB/scancode-toolkit-contrib/
 - :clock1030: metrics : some elements in https://github.com/nexB/scancode-toolkit-contrib/
 
-### Compiled code support
+### Compiled code support (will be spawned as their own tool)
 - :clock1030: ELFs : parsing complete in https://github.com/nexB/scancode-toolkit-contrib/
 - :clock1030: Java byte code : parsing complete in https://github.com/nexB/scancode-toolkit-contrib/
 - :clock1030: Windows PE : parsing complete in https://github.com/nexB/scancode-toolkit-contrib/
 - :clock1030: Mach-O : parsing complete in in https://github.com/nexB/scancode-toolkit-contrib/
 - :white_large_square: Dalvik/dex
 
-### Data exchange
+### Data exchange 
 - :white_large_square:  SPDX data conversion #338
 
 ### Packaging

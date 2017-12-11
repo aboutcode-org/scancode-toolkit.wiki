@@ -207,4 +207,10 @@ In terms of API, there are two stable entry points:
 
 
 
+Can I install ScanCode in a Unicode path?
+=========================================
 
+No for now. See https://github.com/nexB/scancode-toolkit/issues/867
+There is a bug in virtualenv on Python2 https://github.com/pypa/virtualenv/issues/457 
+At this stage and until we completed the migration to Python 3 there is no way out but 
+to use a path that contains only ASCII characters.

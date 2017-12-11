@@ -49,6 +49,12 @@ for instructions to compile Python from sources on Centos.
   Download and install Python from this url:                                                 
   https://www.python.org/ftp/python/2.7.13/python-2.7.13-macosx10.6.pkg
 
+Do not use Unicode, non-ASCII in your installation Path                                                                
+-------------------------------------------------------
+
+There is a bug in underlying libraries that prevent this.                                      
+
+
 Installation on Linux and Mac                                                                
 -----------------------------                                                                
                                                                                              

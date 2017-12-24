@@ -48,7 +48,7 @@ team will probably need to build internal expertise or use outside experts (like
 ScanCode is written in Python and also uses other open source packages.
 
 
-**Alternatives?**
+**Alternatives ?**
 
 There are several utilities that do some of what ScanCode does - e.g. you can grep files for 
 copyright and license text. This may work well for simple cases - e.g. at the single file level, 

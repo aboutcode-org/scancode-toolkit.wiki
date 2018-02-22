@@ -28,6 +28,9 @@ If Python 2.7 is not available from your package manager, you must compile it fr
 For instance, visit https://github.com/dejacode/about-code-tool/wiki/BuildingPython27OnCentos6
 for instructions to compile Python from sources on Centos.                                 
                                                                                              
+  * On Ubuntu 12.04, 14.04 and 16.04, you will need to install these packages first: ``python-dev bzip2 xz-utils zlib1g libxml2-dev libxslt1-dev``
+* On Debian and Debian-based distros, you will need to install these packages first: ``python-dev libbz2-1.0 xz-utils zlib1g libxml2-dev libxslt1-dev``
+* On RPM-based distros, you will need to install these packages first: ``python-devel zlib bzip2-libs xz-libs libxml2-devel libxslt-devel``
 
 - **On Windows**:                                                                            
                                                                                              
@@ -35,7 +38,7 @@ for instructions to compile Python from sources on Centos.
   on 32-bit or 64-bit. **DO NOT USE Python X86_64 installer** even if you run 64 bit Windows.
                                                                                              
   Download Python from this url:                                                             
-  https://www.python.org/ftp/python/2.7.14/python-2.7.14.msi                                 
+  https://www.python.org/ftp/python/2.7.13/python-2.7.13.msi                                 
                                                                                              
   Install Python on the c: drive and use all default installer options.                      
   See the Windows installation section for more installation details.                        
@@ -44,30 +47,35 @@ for instructions to compile Python from sources on Centos.
 - **On Mac**:                                                                                
                                                                                              
   Download and install Python from this url:                                                 
-  https://www.python.org/ftp/python/2.7.14/python-2.7.14-macosx10.6.pkg
+  https://www.python.org/ftp/python/2.7.13/python-2.7.13-macosx10.6.pkg
+
+Do not use Unicode, non-ASCII in your installation Path                                                                
+-------------------------------------------------------
+
+There is a bug in underlying libraries that prevent this.                                      
 
 
 Installation on Linux and Mac                                                                
 -----------------------------                                                                
                                                                                              
 Download and extract the latest ScanCode release from:                                       
-https://github.com/nexB/deltacode/releases/latest                                     
+https://github.com/nexB/scancode-toolkit/releases/latest                                     
                                                                                              
                                                                                              
 Open a terminal in the extracted directory and run::                                         
                                                                                              
-    ./deltacode --help                                                                        
+    ./scancode --help                                                                        
                                                                                              
-This will configure DeltaCode and display the command line help.                              
+This will configure ScanCode and display the command line help.                              
                                                                                              
                                                                                              
 Installation on Windows                                                                      
 -----------------------                                                                   
                                                                                           
 Download the latest ScanCode release zip file from:                                       
-https://github.com/nexB/deltacode/releases/latest                                  
+https://github.com/nexB/scancode-toolkit/releases/latest                                  
                                                                                           
-* In Windows Explorer, select the downloaded DeltaCode zip and right-click.                
+* In Windows Explorer, select the downloaded ScanCode zip and right-click.                
 * In the pop-up menu select 'Extract All...'                                              
 * In the pop-up window 'Extract zip folders' use the default options to extract.          
 * Once the extraction is complete, a new Windows Explorer window will pop-up.             
@@ -85,20 +93,20 @@ https://github.com/nexB/deltacode/releases/latest
                                                                                           
        cd                                                                                 
                                                                                           
-* then right-click in this window and select Paste. This will paste the path where you extracted DeltaCode.
+* then right-click in this window and select Paste. This will paste the path where you extracted ScanCode.
 * Press Enter.                                                                            
-* This will change the current location of your command prompt to the root directory where DeltaCode is installed.
+* This will change the current location of your command prompt to the root directory where scancode is installed.
 * Then type::                                                                             
                                                                                           
-        deltacode --help                                                                       
+        scancode -h                                                                       
                                                                                           
-* Press enter. This will configure your DeltaCode installation.                            
-* Several messages are displayed followed by the deltacode command help.                   
+* Press enter. This will configure your ScanCode installation.                            
+* Several messages are displayed followed by the scancode command help.                   
 * The installation is complete.                                                           
                                                                                           
                                                                                           
 Un-installation                                                                           
 ===============                                                                           
-* Delete the directory in which you extracted DeltaCode.                                   
+* Delete the directory in which you extracted ScanCode.                                   
 * Delete any temporary files created in your system temp directory under a                
-  deltacode_<xxx> directory.
+  scancode_<xxx> directory.

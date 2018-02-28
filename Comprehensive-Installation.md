@@ -75,25 +75,26 @@ Installation on Windows
 Download the latest ScanCode release zip file from:                                       
 https://github.com/nexB/scancode-toolkit/releases/latest                                  
                                                                                           
-* In Windows Explorer, select the downloaded ScanCode zip and right-click.                
+* In Windows Explorer (called File Explorer on Windows 10), select the downloaded ScanCode zip and right-click.                
 * In the pop-up menu select 'Extract All...'                                              
-* In the pop-up window 'Extract zip folders' use the default options to extract.          
-* Once the extraction is complete, a new Windows Explorer window will pop-up.             
+* In the pop-up window 'Extract zip folders' ('Extract Compressed (Zipped) Folders' on Windows 10) use the default options to extract.          
+* Once the extraction is complete, a new Windows Explorer/File Explorer window will pop up.             
 * In this Explorer window, select the new folder that was created and right-click.        
-* In the pop-up menu select 'Properties'                                                  
-* In the pop-up window 'Properties', select the Location value. Copy this in clipboard.   
-* Press the start menu button.                                                            
-* In the search box type::                                                                
+  * On Windows 10, double-click the new folder, select one of the files inside the folder (e.g., 'setup.py'), and right-click.
+* In the pop-up menu select 'Properties'.                                                  
+* In the pop-up window 'Properties', select the Location value. Copy this to the clipboard and close the 'Properties' window.   
+* Press the start menu button.  (On Windows 10, click the search box or search icon in the taskbar.)                                                            
+* In the search box type:                                                                
                                                                                           
         cmd                                                                               
                                                                                           
-* Select 'cmd.exe' listed in the search results.                                          
-* A new 'cmd.exe' window pops-up.                                                         
-* In this window (aka. a command prompt), type this (this is 'cd' followed by a space)::  
+* Select 'cmd.exe' listed in the search results.  (On Windows 10, you may see 'Command Prompt' instead -- select that.)                                          
+* A new 'cmd.exe' window ('Command Prompt' on Windows 10) pops up.                                                         
+* In this window (aka a 'command prompt'), type the following (i.e., 'cd' followed by a space):  
                                                                                           
        cd                                                                                 
                                                                                           
-* then right-click in this window and select Paste. This will paste the path where you extracted ScanCode.
+* Right-click in this window and select Paste. This will paste the path where you extracted ScanCode.
 * Press Enter.                                                                            
 * This will change the current location of your command prompt to the root directory where scancode is installed.
 * Then type::                                                                             

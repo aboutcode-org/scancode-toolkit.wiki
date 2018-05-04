@@ -210,7 +210,15 @@ In terms of API, there are two stable entry points:
 Can I install ScanCode in a Unicode path?
 =========================================
 
-No for now. See https://github.com/nexB/scancode-toolkit/issues/867
+Not for now. See https://github.com/nexB/scancode-toolkit/issues/867
 There is a bug in virtualenv on Python2 https://github.com/pypa/virtualenv/issues/457 
 At this stage and until we completed the migration to Python 3 there is no way out but 
 to use a path that contains only ASCII characters.
+
+The line numbers for a copyright found in a binary are weird. What do they mean?
+================================================================================
+
+When scanning binaries, the line numbers are just a relative indication of where
+a detection was found: there is no such thing as lines in a binary. The numbers
+reported are based on the strings extracted from the binaries, typically broken
+as new lines with each NULL character. They can be safely ignored. 

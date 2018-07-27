@@ -36,3 +36,28 @@ For example, use the following command to run a File Info and License scan on
 ```
 $ scancode --info --license /path/to/codebase/ --license-policy ~/path/to/policy-file.yml --json-pp ~/path/to/scan-output.json 
 ```
+
+
+## Example Output
+Here is an example of the ScanCode output after running `--license-policy`:
+```
+ {
+  "path": "samples/zlib/deflate.c",
+  "type": "file",
+  "licenses": [
+    {
+      "key": "zlib",
+      ...
+      ...
+      ...
+    }
+  ],
+  "license_policy": {
+    "license_key": "zlib",
+    "label": "Approved License",
+    "color_code": "#00800",
+    "icon": "icon-ok-circle"
+  },
+  "scan_errors": []
+}
+```

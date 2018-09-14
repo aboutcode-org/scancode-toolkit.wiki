@@ -3,10 +3,11 @@
 ### JSON
 Currently, scancode's default behavior is output scan results in `.json` format. For example, running the command `scancode /path/to/target/dir` will output scan results in json format to stdout. A command in this format: `scancode /path/to/target/dir /path/to/output.json` will save the scancode results to the specified `json` file. 
 
-### HTML-based
-If you wish to have a more human-oriented visual display of scancode results, you can pass a `--format` argument to scancode. The following commands will output scan results in a formatted html page or simple web application: 
+### HTML
+If you want HTML output of scancode results, you can pass either the `--format` or the '--html' argument to scancode depending on version. Newer versions of scancode us --html. The following commands will output scan results in a formatted html page or simple web application: 
 - `scancode --format html /path/to/target/dir /path/to/output.html`
 - `scancode --format html-app /path/to/target/dir /path/to/output.html`
+- `scancode --html /path/to/target/dir /path/to/output.html`
 
 ### Custom format
 While the three built-in output formats are convenient for a verity of use-cases, one may wish to create their own output template which can be passed to the `--format` argument. Scancode makes this very easy, as it uses the popular Jinja2 template engine. Simply pass the path to the custom template to the `--format` argument, or drop it in a folder to `src/scancode/templates` directory. 

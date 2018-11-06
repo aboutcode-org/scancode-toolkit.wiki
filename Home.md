@@ -13,8 +13,7 @@ much harder to accomplish than it should be because:
 ScanCode tries to address this issue by offering:
  * A comprehensive code scanner that can detect origin or license information inside codebase files,
  * A simple command line approach that runs on Windows, Linux, and Mac,
- * Your choice of JSON or HTML output for integration with other tools,
- * A simple HTML browser option for easy visualization of scan results,
+ * Your choice of JSON or other output formats (HTML, CSV) for integration with other tools,
  * Well-tested, easy to hack, and well-documented code, and
  * Release of the code and reference data under attribution licenses (Apache 2.0 and CC-BY-1.0)
 

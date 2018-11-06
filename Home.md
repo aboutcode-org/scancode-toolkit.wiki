@@ -38,8 +38,8 @@ Given a codebase in a directory, ScanCode will:
  * Use an extensible rules engine to detect open source license text and notices,
  * Use a specialized parser to capture copyright statements,
  * Identify packaged code and collect metadata from packages,
- * Report the results in your choice of JSON or HTML for integration with other tools, or
- * Display the results in a local HTML browser application to assist your analysis.
+ * Report the results in the formats of you choice (JSON, CSV, etc.) for integration with other tools, or
+ * Browse the results using the AboutCode Manager companion app from https://github.com/nexB/aboutcode-manager to assist your analysis.
 
 ScanCode should enable you to identify the “easy” cases on your own, but a software development 
 team will probably need to build internal expertise or use outside experts (like nexB) in many cases.

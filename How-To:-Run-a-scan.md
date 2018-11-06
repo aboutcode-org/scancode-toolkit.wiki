@@ -3,8 +3,7 @@
 ScanCode results are provided as:
 
 1. JSON file (default)
-2. html-app (dynamic html)
-3. html (static html)
+2. html (static html)
 
 The basic usage is:
 

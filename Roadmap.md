@@ -29,24 +29,24 @@ This is a high level list of what we are working on and what is completed.
 - :white_large_square: other Linux distro packages
 
 ### License detection
-- :clock1030: support and detect license expressions (code in https://github.com/nexB/license-expression/ )
+- :white_check_mark: support and detect license expressions (code in https://github.com/nexB/license-expression/ )
 - :clock1030: support and detect composite licenses
 - :white_large_square: support custom licenses
 - :white_large_square: move licenses data set to external separate repository
-- :white_large_square: Improved unknown license detection
-- :clock1030: sync with external sources (DejaCode, SPDX, etc.)
+- :white_check_mark: Improved unknown license detection
+- :white_check_mark: sync with external sources (DejaCode, SPDX, etc.)
 
 ### Copyrights
-- :white_large_square: speed up copyright detection
-- :white_large_square: improved detected lines range
-- :white_large_square: streamline grammar of copyright parser
-- :white_large_square: normalize holders and authors for summarization
-- :white_large_square: normalize and streamline results data format 
+- :white_check_mark: speed up copyright detection
+- :white_check_mark: improved detected lines range
+- :white_check_mark: streamline grammar of copyright parser
+- :white_check_mark: normalize holders and authors for summarization
+- :white_check_mark: normalize and streamline results data format 
 
 ### Core features
 - :white_check_mark: pre scan filtering (ignore binaries, etc) 
 - :white_check_mark: pre/post/ouput plugins! (worked as part of the GSoC by @yadsharaf )
-- :white_large_square: scan plugins (e.g. plugins that run a scan to collect data)
+- :white_check_mark: scan plugins (e.g. plugins that run a scan to collect data)
 - :clock1030: support Python 3 #295
 - :clock1030: transparent archive extraction (as opposed to on-demand with `extractcode`)
 - :clock1030: scancode.yml configuration file for exclusions, defaults, scan failure conditions, etc.
@@ -57,8 +57,8 @@ This is a high level list of what we are working on and what is completed.
 - :clock1030: native support for ABC Data (See https://github.com/nexB/aboutcode/blob/master/aboutcode-data/README.rst )
 
 ### Classification, summarization and deduction
-- :clock1030:  File classification #426
-- :white_large_square: summarize and aggregate data #377 ... only at the package level
+- :white_check_mark:  File classification #426
+- :white_check_mark: summarize and aggregate data #377 at the top level
 
 ### Source code support (some will be spawned as their own tool)
 - :clock1030: symbols : parsing complete in https://github.com/nexB/scancode-toolkit-contrib/
@@ -72,11 +72,11 @@ This is a high level list of what we are working on and what is completed.
 - :white_large_square: Dalvik/dex
 
 ### Data exchange 
-- :white_large_square:  SPDX data conversion #338
+- :white_check_mark:  SPDX data conversion #338
 
 ### Packaging
 - :white_large_square: simpler installation, automated installer
-- :white_large_square: distro-friendly packaging
+- :white_check_mark: distro-friendly packaging
 - :white_large_square: unbundle and package as multiple libaries (commoncode, extractcode, etc)
 
 ### Documentation

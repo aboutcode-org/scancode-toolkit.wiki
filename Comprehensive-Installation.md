@@ -1,53 +1,52 @@
-Comprehensive Installation                                                                   
-==========================                                                                   
-ScanCode requires Python 2.7.x and is tested on Linux, Mac, and Windows.                     
-Make sure Python 2.7 is installed first.                                                     
-                                                                                             
-System Requirements                                                                          
--------------------                                                                          
-                                                                                             
-**Hardware** :                                                                               
+Comprehensive Installation
+==========================
+ScanCode requires Python 2.7.x and is tested on Linux, Mac, and Windows.
+Make sure Python 2.7 is installed first.
+
+System Requirements
+-------------------
+
+**Hardware** :
 ScanCode will run best with a modern X86 processor and at least 2GB of RAM and 250MB of disk.
-                                                                                             
-**Supported operating systems** : ScanCode should run on these OSes:                         
-                                                                                             
+
+**Supported operating systems** : ScanCode should run on these OSes:
+
 * Linux: on most recent 64-bit Linux distributions (32-bit distros are only partially supported),
-* Mac: on recent Mac OSX (10.6.8 and up),                                                    
-* Windows: on Windows 7 and up (32- or 64-bit) using a 32-bit Python.                        
-                                                                                             
+* Mac: on recent Mac OSX (10.6.8 and up),
+* Windows: on Windows 7 and up (32- or 64-bit) using a 32-bit Python.
+
 Prerequisites                                                                                
 -------------                                                                                
-                                                                                             
-ScanCode needs a Python 2.7 interpreter.                                                     
-                                                                                             
-- **On Linux**:                                                                              
-                                                                                             
-Use your package manager to install `python2.7`.                                           
-If Python 2.7 is not available from your package manager, you must compile it from sources.
-                                                                                             
-For instance, visit https://github.com/dejacode/about-code-tool/wiki/BuildingPython27OnCentos6
-for instructions to compile Python from sources on Centos.                                 
-                                                                                             
-  * On Ubuntu 12.04, 14.04 and 16.04, you will need to install these packages first: ``python-dev bzip2 xz-utils zlib1g libxml2-dev libxslt1-dev``
-* On Debian and Debian-based distros, you will need to install these packages first: ``python-dev libbz2-1.0 xz-utils zlib1g libxml2-dev libxslt1-dev``
-* On RPM-based distros, you will need to install these packages first: ``python-devel zlib bzip2-libs xz-libs libxml2-devel libxslt-devel``
 
-- **On Windows**:                                                                            
+ScanCode needs a Python 2.7 interpreter.
+
+* **On Linux**:
+         
+Use your package manager to install `python2.7`.
+If Python 2.7 is not available from your package manager, you must compile it from sources.
+  
+For instance, visit https://github.com/dejacode/about-code-tool/wiki/BuildingPython27OnCentos6
+for instructions to compile Python from sources on Centos.
+
+  * On Ubuntu 12.04, 14.04 and 16.04, you will need to install these packages first: ``python-dev bzip2 xz-utils zlib1g libxml2-dev libxslt1-dev``
+
+  * On Debian and Debian-based distros you will need to install these packages first: ``python-dev libbz2-1.0 xz-utils zlib1g libxml2-dev libxslt1-dev``
+
+  * On RPM-based distros, you will need to install these packages first: ``python-devel zlib bzip2-libs xz-libs libxml2-devel libxslt-devel``
+
+* **On Windows**:
+
+Use the Python 2.7 32-bit (e.g. the Windows x86 MSI installer) for X86 regardless of whether you run Windows on 32-bit or 64-bit. **DO NOT USE Python X86_64 installer** even if you run 64 bit Windows.
+Download Python from this url: https://www.python.org/ftp/python/2.7.13/python-2.7.13.msi
+
+Install Python on the c: drive and **use all default installer options**(scancode will try to find python just in c:\python27\python.exe). 
+See the Windows installation section for more installation details.                        
                                                                                              
-  Use the Python 2.7 32-bit (e.g. the Windows x86 MSI installer) for X86 regardless of whether you run Windows
-  on 32-bit or 64-bit. **DO NOT USE Python X86_64 installer** even if you run 64 bit Windows.
                                                                                              
-  Download Python from this url:                                                             
-  https://www.python.org/ftp/python/2.7.13/python-2.7.13.msi                                 
-                                                                                             
-  Install Python on the c: drive and **use all default installer options**(scancode will try to find python just in c:\python27\python.exe).                      
-  See the Windows installation section for more installation details.                        
-                                                                                             
-                                                                                             
-- **On Mac**:                                                                                
-                                                                                             
-  Download and install Python from this url:                                                 
-  https://www.python.org/ftp/python/2.7.13/python-2.7.13-macosx10.6.pkg
+* **On Mac**:
+
+Download and install Python from this url:
+https://www.python.org/ftp/python/2.7.13/python-2.7.13-macosx10.6.pkg
 
 Do not use Unicode, non-ASCII in your installation Path                                                                
 -------------------------------------------------------

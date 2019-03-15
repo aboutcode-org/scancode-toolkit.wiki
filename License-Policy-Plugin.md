@@ -34,7 +34,7 @@ To apply License Policies during a ScanCode scan, specify the `--license-policy`
 For example, use the following command to run a File Info and License scan on 
 `/path/to/codebase/`, using a License Policy file found at `~/path/to/policy-file.yml`:
 ```
-$ scancode --info --license /path/to/codebase/ --license-policy ~/path/to/policy-file.yml --json-pp ~/path/to/scan-output.json 
+$ scancode -clipeu /path/to/codebase/ --license-policy ~/path/to/policy-file.yml --json-pp ~/path/to/scan-output.json 
 ```
 
 

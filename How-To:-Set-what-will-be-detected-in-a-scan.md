@@ -5,7 +5,7 @@ ScanCode allows you to scan a codebase for license, copyright and other interest
 | -c, --copyright | Scan for copyrights. [default]        |
 | -l, --license   | Scan for licenses. [default]          |
 | -p, --package   | Scan for packages. [default]          |
-| -i, --info      | Scan for files information. [default] |
+| -i, --info      | Scan for file information. [default] |
 | -e, --email     | Scan for emails.                      |
 | -u, --url       | Scan for urls.                        |
 

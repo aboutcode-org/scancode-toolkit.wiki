@@ -7,7 +7,7 @@
 
 **# Solution:** [Scancode](https://github.com/nexB/scancode-toolkit/) needs to be ported to python 3 and all tests suit must passed on both version of Python.The main difference that makes Python 3 better than Python 2.x is that the support for unicode is greatly improved in Python 3 .This will also be useful for scancode as scancode has users in more than 100 languages and it's easy to translate strings from unicode to other languages. 
 
-**# Objective**: To make scancode-toolkit installable on Python 3.6.8 just as it install with python 2.7 .
+**# Objective**: To make scancode-toolkit installable on Python 3.6.8 just as it install with Python 2.7 
 
 ## Implementation: 
 
@@ -31,7 +31,7 @@ After porting, i have marked these modules as ported `scanpy3` with help of **co
 Dependencies has fixed at the time of porting module.
 
 ## Challenging part of Project: 
-It is very difficult to deal with paths on different operating systems.The issue is around macOS/Windows/Linux. The first two OS handle unicode paths alright on Python 2 and 3 but not completely on macOS Mojave because its filesystem encoding is APFS. Linux paths are bytes and os.listdir is broken on Python 2. As a result you can only sanely handle Linux paths as bytes on Python2. But on Python3 things seems to be corrected and working on unicode and Linux.
+It is very difficult to deal with paths on different operating systems.The issue is around macOS/Windows/Linux. The first two OS handle unicode paths alright on Python 2 and 3 but not completely on macOS Mojave because its filesystem encoding is APFS. Linux paths are bytes and os.listdir is broken on Python 2. As a result you can only sanely handle Linux paths as bytes on Python 2. But on Python 3 things seems to be corrected and working on unicode and Linux. 
 
 For more details visit here : https://vstinner.github.io/painful-history-python-filesystem-encoding.html and [jaraco/path.py#130](https://github.com/jaraco/path.py/issues/130)
 

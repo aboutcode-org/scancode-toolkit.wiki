@@ -30,7 +30,7 @@ For example :All module is dependent on commoncode, so it must be ported first.I
 After porting, i have marked these modules as ported `scanpy3` with help of **conffest** plugin(created by @pombredane). **Conffest** plugin is heart of this project. Without this, it was very difficult to do. 
 Dependencies has fixed at the time of porting module.
 
-# Challenging part of Project: 
+## Challenging part of Project: 
 It is very difficult to deal with paths on different operating systems.The issue is around macOS/Windows/Linux. The first two OS handle unicode paths alright on Python 2 and 3 but not completely on macOS Mojave because its filesystem encoding is APFS. Linux paths are bytes and os.listdir is broken on Python 2. As a result you can only sanely handle Linux paths as bytes on Python2. But on Python3 things seems to be corrected and working on unicode and Linux.
 
 For more details visit here : https://vstinner.github.io/painful-history-python-filesystem-encoding.html and [jaraco/path.py#130](https://github.com/jaraco/path.py/issues/130)

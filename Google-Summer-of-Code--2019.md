@@ -1,0 +1,1 @@
+Port **scancode-toolkit** to Python 3

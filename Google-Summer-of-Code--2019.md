@@ -37,7 +37,7 @@ For more details visit here : https://vstinner.github.io/painful-history-python-
 
 We came with various Solution: 
 
-* To use pathlib which generally handle things correctly across platforms. And for backports we use pathlib 2.
+* To use pathlib which generally handle paths correctly across platforms. And for backports we use pathlib 2.
 But this solution also fails because pathlib 2 does not work as expected wrt unicode vs bytes. And os.listdir also doesn't work properly.
 
 * To use [path.py](https://pypi.org/project/path.py/) which handles the paths across all the platforms even on macOS Mojave .

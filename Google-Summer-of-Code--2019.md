@@ -37,8 +37,8 @@ For more details visit here : https://vstinner.github.io/painful-history-python-
 
 We came with various Solution: 
 
-* To use pathlib which generally handle things correctly across platforms. And for backports we use pathlib2.
-But this solution also fails because pathlib2 does not work as expected wrt unicode vs bytes. And os.listdir also doesn't work properly.
+* To use pathlib which generally handle things correctly across platforms. And for backports we use pathlib 2.
+But this solution also fails because pathlib 2 does not work as expected wrt unicode vs bytes. And os.listdir also doesn't work properly.
 
 * To use [path.py](https://pypi.org/project/path.py/) which handles the paths across all the platforms even on macOS Mojave .
 
@@ -50,7 +50,7 @@ Project was tracked in this ticket [nexB/scancode-toolkit#295](https://github.co
 
 **Project link :** [Port Scancode to Python 3](https://summerofcode.withgoogle.com/projects/#5969926387400704)
 
-**My contribution :** [Commits](https://github.com/nexB/scancode-toolkit/commits?author=Abhishek-Dev09) 
+**My contribution :** [List of Commits](https://github.com/nexB/scancode-toolkit/commits?author=Abhishek-Dev09) 
 
 **Note : Please give your feedback [here](https://github.com/nexB/scancode-toolkit/issues/295)**  
 

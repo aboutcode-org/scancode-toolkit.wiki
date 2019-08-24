@@ -5,9 +5,9 @@
 
 **# Problem:** Since Python 2.7 will retire in few months and no longer maintained.
 
-**# Solution:** [Scancode](https://github.com/nexB/scancode-toolkit/) needs to be ported to python 3 and all tests suit must passed on both version of Python.The main difference that makes Python 3 better than Python 2.x is that the support for unicode is greatly improved in Python 3 .This will also be useful for scancode as scancode has users in more than 100 languages and it's easy to translate strings from unicode to other languages. 
+**# Solution:** [Scancode](https://github.com/nexB/scancode-toolkit/) needs to be ported to python 3 and all test suites must passed on both version of Python.The main difference that makes Python 3 better than Python 2.x is that the support for unicode is greatly improved in Python 3 .This will also be useful for scancode as scancode has users in more than 100 languages and it's easy to translate strings from unicode to other languages. 
 
-**# Objective**: To make scancode-toolkit installable on Python 3.6.8 just as it install with Python 2.7 
+**# Objective**: To make scancode-toolkit installable on on Python 3.6 and higher just as it install with Python 2.7 .
 
 ## Implementation: 
 
@@ -27,7 +27,7 @@ For example :All module is dependent on commoncode, so it must be ported first.I
      11. summarycode
      12. fixup the remaining bits and tests
 
-After porting, i have marked these modules as ported `scanpy3` with help of **conffest** plugin(created by @pombredane). **Conffest** plugin is heart of this project. Without this, it was very difficult to do. 
+After porting, i have marked these modules as ported `scanpy3` with help of **conffest** plugin(created by [@pombredanne](https://github.com/pombredanne)). **Conffest** plugin is heart of this project. Without this, it was very difficult to do. 
 Dependencies has fixed at the time of porting module.
 
 ## Challenging part of Project: 

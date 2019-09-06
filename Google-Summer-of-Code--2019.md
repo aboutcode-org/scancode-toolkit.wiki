@@ -5,15 +5,15 @@
 
 **# Problem:** Since Python 2.7 will retire in few months and no longer maintained.
 
-**# Solution:** [Scancode](https://github.com/nexB/scancode-toolkit/) needs to be ported to python 3 and all test suites must passed on both version of Python. The main difference that makes Python 3 better than Python 2.x is that the support for unicode is greatly improved in Python 3 .This will also be useful for scancode as scancode has users in more than 100 languages and it's easy to translate strings from unicode to other languages. 
+**# Solution:** [Scancode](https://github.com/nexB/scancode-toolkit/) needs to be ported to python 3 and all test suites must be passed on both version of Python. The main difference that makes Python 3 better than Python 2.x is that the support for unicode is greatly improved in Python 3 .This will also be useful for scancode as scancode has users in more than 100 languages and it's easy to translate strings from unicode to other languages. 
 
 **# Objective**: To make scancode-toolkit installable on on Python 3.6 and higher just as it install with Python 2.7 .
 
 ## Implementation: 
 
-* It was started in development mode(editable mode) and then i was move to work in virtual environments.
+* It was started in development mode(editable mode) and then it was move to work in virtual environments.
 * I have worked module by module according to order of hierarchy of module. 
-For example :All module is dependent on commoncode, so it must be ported first.In this way we have created the Porting order:
+For example :All module is dependent on commoncode, so it must be ported first. In this way we have created the Porting order:
      1. commoncode
      2. plugincode
      3. typecode

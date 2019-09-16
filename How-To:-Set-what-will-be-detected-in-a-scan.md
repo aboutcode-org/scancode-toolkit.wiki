@@ -15,24 +15,24 @@ The following examples will use the ```samples``` directory that is provided wit
 
 To scan for licenses, copyrights, urls, emails, package information, and file information
 
-    ./scancode -clip -e -u --format html-app samples samples.html
+    ./scancode -clip -e -u --html samples.html samples
 
 
 ## Scan for license and copyright clues:
     
-    ./scancode -cl --format html-app samples samples.html
+    ./scancode -cl --html samples.html samples
 
 ## Scan for emails and URLs:
 
-    ./scancode -e -u --format html-app samples samples.html
+    ./scancode -e -u --html samples.html samples
 
 ## Scan for package information:
 
-    ./scancode -p --format html-app samples samples.html
+    ./scancode -p --html samples.html samples
 
 ## Scan for file information:
    
-    ./scancode -i --format html-app samples samples.html
+    ./scancode -i --html samples.html samples
 
 ## To see more example scans:
 

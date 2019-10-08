@@ -1,7 +1,5 @@
 ## Introduction
 
-[WIP]
-
 ### Automatic vs. Manual Installation
 
 #### Automatic
@@ -28,15 +26,15 @@ This wiki page will focus on manually-installed post-scan plugins.
 
 To illustrate the creation of a simple post-scan plugin, we'll create a hypothetical plugin named `Hello ScanCode`.  We'll create 3 folders:
 
-A. Top-level folder -- `/hello-scancode/`
-B. `/src/` folder
-C. `/hello_scancode/` folder
+1. Top-level folder -- `/scancode-hello/`
+2. `/src/` folder
+3. `/hello_scancode/` folder
 
-### A. The top-level folder -- `/hello-scancode/`
+### 1. Top-level folder -- `/scancode-hello/`
 
-(1) In the `/scancode-toolkit/plugins/` directory, add a folder with a relevant name, e.g., `hello-scancode`.  This folder will hold all of your plugin code.
+A. In the `/scancode-toolkit/plugins/` directory, add a folder with a relevant name, e.g., `scancode-hello`.  This folder will hold all of your plugin code.
 
-(2) Inside the `/hello-scancode/` folder you'll need to add a new folder named `src` and 7 files.
+B. Inside the `/scancode-hello/` folder you'll need to add a new folder named `src` and 7 files.
 
 `/src/` -- This folder will contain your primary Python code and is discussed in more detail in the following section.
 
@@ -47,8 +45,9 @@ C. `/hello_scancode/` folder
 /dist/
 ```
 
-* `apache-2.0.LICENSE` -- See, e.g., [/plugins/scancode-ignore-binaries/apache-2.0.LICENSE](https://github.com/nexB/scancode-toolkit/blob/develop/plugins/scancode-ignore-binaries/apache-2.0.LICENSE)
-* `MANIFEST.in` 
+`apache-2.0.LICENSE` -- See, e.g., [/plugins/scancode-ignore-binaries/apache-2.0.LICENSE](https://github.com/nexB/scancode-toolkit/blob/develop/plugins/scancode-ignore-binaries/apache-2.0.LICENSE)
+
+`MANIFEST.in` 
 
 ```
 graft src
@@ -64,9 +63,11 @@ include apache-2.0.LICENSE
 global-exclude *.py[co] __pycache__ *.*~
 ```
 
-* `NOTICE` -- See, e.g., [/plugins/scancode-ignore-binaries/NOTICE](https://github.com/nexB/scancode-toolkit/blob/develop/plugins/scancode-ignore-binaries/NOTICE)
-* `README.md` 
-* `setup.cfg` 
+`NOTICE` -- See, e.g., [/plugins/scancode-ignore-binaries/NOTICE](https://github.com/nexB/scancode-toolkit/blob/develop/plugins/scancode-ignore-binaries/NOTICE)
+
+`README.md` 
+
+`setup.cfg` 
 
 ```
 [metadata]
@@ -79,7 +80,7 @@ universal = 1
 release = clean --all  bdist_wheel
 ```
 
-* `setup.py` -- This is an example of what our `setup.py` file would look like:
+`setup.py` -- This is an example of what our `setup.py` file would look like:
 
 ```
 #!/usr/bin/env python
@@ -137,25 +138,32 @@ setup(
 
 ```
 
-### B. The `/src/` folder
+### 2. The `/src/` folder
 
-(1) Add an `__init__.py` file inside the `src` folder.  This file can be empty, and is used to indicate that the folder should be treated as a Python package directory.  [No longer required when ScanCode moves from Python 2.7 to 3.5+?]
+A. Add an `__init__.py` file inside the `src` folder.  This file can be empty, and is used to indicate that the folder should be treated as a Python package directory.  
 
-(2) Add a folder that will contain our primary code -- we'll name the folder `hello_scancode`.  If you look at the example of the `setup.py` file above, you'll see this line in the `entry_points` section:
+> [No longer required when ScanCode moves from Python 2.7 to 3.5+?]
+
+B. Add a folder that will contain our primary code -- we'll name the folder `hello_scancode`.  If you look at the example of the `setup.py` file above, you'll see this line in the `entry_points` section:
 
 ```
 'hello = hello_scancode.hello_scancode:SayHello',
 ```
 
-`hello` refers to the name of the command flad, the first `hello_scancode` is the name of the folder we just created, the second `hello_scancode` is the name of the `.py` file containing our code (discussed in the next section), and `SayHello` is the name of the `PostScanPlugin` class we create in that file (also discussed below).
+* `hello` refers to the name of the command flag.
+* The first `hello_scancode` is the name of the folder we just created.
+* The second `hello_scancode` is the name of the `.py` file containing our code (discussed in the next section).
+* `SayHello` is the name of the `PostScanPlugin` class we create in that file (see sample code below).
 
-### C. The `/hello_scancode/` folder
+### 3. The `/hello_scancode/` folder
 
-(1) Add an `__init__.py` file inside the `hello_scancode` folder.
+A. Add an `__init__.py` file inside the `hello_scancode` folder.  As noted above, this file can be empty.
 
-(2) Add a `hello_scancode.py` file.
+B. Add a `hello_scancode.py` file.
 
-#### Notice at the top of the file
+##### Notice at the top of the file
+
+> [What notice text is required?  Suggested?]
 
 ```
 #
@@ -183,7 +191,7 @@ setup(
 #  Visit https://github.com/nexB/scancode-toolkit/ for support and download.
 ```
 
-#### Imports
+##### Imports
 
 ```
 from __future__ import absolute_import
@@ -197,7 +205,9 @@ from scancode import CommandLineOption
 from scancode import POST_SCAN_GROUP
 ```
 
-#### Create a `PostScanPlugin` class
+##### Create a `PostScanPlugin` class
+
+The `PostScanPlugin` class (see [code](https://github.com/nexB/scancode-toolkit/blob/develop/src/plugincode/post_scan.py#L40-L45)) inherits from the `CodebasePlugin` class (see [code](https://github.com/nexB/scancode-toolkit/blob/794d7acf78480823084def703b5d61ade12efdf2/src/plugincode/__init__.py#L139-L150)), which inherits from the `BasePlugin` class (see [code](https://github.com/nexB/scancode-toolkit/blob/794d7acf78480823084def703b5d61ade12efdf2/src/plugincode/__init__.py#L38-L136)).
 
 ```
 @post_scan_impl

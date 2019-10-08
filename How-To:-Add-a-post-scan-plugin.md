@@ -32,13 +32,102 @@ To illustrate the creation of a simple post-scan plugin, we'll create a hypothet
 
 (2) Inside the `/hello-scancode/` folder you'll need to add a new folder named `src` and 7 files.
 * `/src/` -- This folder will contain your primary Python code and is discussed in more detail in the following section.
-* `.gitignore` -- x
-* `apache-2.0.LICENSE` -- x
+* `.gitignore` -- See, e.g., [/plugins/scancode-ignore-binaries/.gitignore](https://github.com/nexB/scancode-toolkit/blob/develop/plugins/scancode-ignore-binaries/.gitignore)
+
+```
+/build/
+/dist/
+```
+
+* `apache-2.0.LICENSE` -- See, e.g., [/plugins/scancode-ignore-binaries/apache-2.0.LICENSE](https://github.com/nexB/scancode-toolkit/blob/develop/plugins/scancode-ignore-binaries/apache-2.0.LICENSE)
 * `MANIFEST.in` -- x
-* `NOTICE` -- x
-* `README.md` -- x
-* `setup.cfg` -- x
-* `setup.py` -- x
+
+```
+graft src
+
+include setup.py
+include setup.cfg
+include .gitignore
+include README.md
+include MANIFEST.in
+include NOTICE
+include apache-2.0.LICENSE
+
+global-exclude *.py[co] __pycache__ *.*~
+```
+
+* `NOTICE` -- See, e.g., [/plugins/scancode-ignore-binaries/NOTICE](https://github.com/nexB/scancode-toolkit/blob/develop/plugins/scancode-ignore-binaries/NOTICE)
+* `README.md` 
+* `setup.cfg` 
+
+```
+[metadata]
+license_file = NOTICE
+
+[bdist_wheel]
+universal = 1
+
+[aliases]
+release = clean --all  bdist_wheel
+```
+
+* `setup.py` 
+
+```
+#!/usr/bin/env python
+# -*- encoding: utf-8 -*-
+
+from __future__ import absolute_import
+from __future__ import print_function
+
+from glob import glob
+from os.path import basename
+from os.path import join
+from os.path import splitext
+
+from setuptools import find_packages
+from setuptools import setup
+
+
+desc = '''A ScanCode post-scan plugin to to illustrate the creation of a simple post-scan plugin.'''
+
+setup(
+    name='hello-scancode',
+    version='1.0.0',
+    license='Apache-2.0 with ScanCode acknowledgment',
+    description=desc,
+    long_description=desc,
+    author='nexB',
+    author_email='info@aboutcode.org',
+    url='https://github.com/nexB/scancode-toolkit/plugins/scancode-categories',
+    packages=find_packages('src'),
+    package_dir={'': 'src'},
+    py_modules=[splitext(basename(path))[0] for path in glob('src/*.py')],
+    include_package_data=True,
+    zip_safe=False,
+    classifiers=[
+        # complete classifier list: http://pypi.python.org/pypi?%3Aaction=list_classifiers
+        'Development Status :: 4 - Beta',
+        'Intended Audience :: Developers',
+        'License :: OSI Approved :: Apache Software License',
+        'Programming Language :: Python',
+        'Programming Language :: Python :: 2.7',
+        'Topic :: Utilities',
+    ],
+    keywords=[
+        'scancode', 'plugin', 'post-scan'
+    ],
+    install_requires=[
+        'scancode-toolkit',
+    ],
+    entry_points={
+        'scancode_post_scan': [
+            'hello = hello_scancode.hello_scancode:SayHello',
+        ],
+    }
+)
+
+```
 
 ### The `/src/` folder
 
@@ -126,3 +215,9 @@ class SayHello(PostScanPlugin):
 ```
 
 [More to come.]
+
+## More-complex examples
+
+By its nature this Hello ScanCode example is quite simple.  For examples of more-complex structures and functionalities you can take a look at the other post-scan plugins for guidance and ideas.  
+
+One good example is the License Policy post-scan plugin.  This plugin is installed when ScanCode is installed and consequently is not located in the `/plugins/` directory used for manually-installed post-scan plugins.  The code for the License Policy plugin can be found at [/scancode-toolkit/src/licensedcode/plugin_license_policy.py](scancode-toolkit/src/licensedcode/plugin_license_policy.py) and illustrates how a plugin can be used to analyze the results of a ScanCode scan using external data files and add the results of that analysis as a new field in the ScanCode JSON output file.

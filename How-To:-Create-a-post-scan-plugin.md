@@ -22,4 +22,8 @@ https://github.com/nexB/scancode-toolkit/tree/develop/plugins
 
 This wiki page will focus on manually-installed post-scan plugins.
 
-x
+## Example Plugin: Hello ScanCode
+
+To help illustrate the creation of a simple post-scan plugin, we'll walk through the steps to create Hello ScanCode [coming soon -- currently a WIP].
+
+[More to come.]

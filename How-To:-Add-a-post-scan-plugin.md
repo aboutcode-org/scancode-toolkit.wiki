@@ -26,15 +26,21 @@ This wiki page will focus on manually-installed post-scan plugins.
 
 ## Example Plugin: Hello ScanCode
 
-To illustrate the creation of a simple post-scan plugin, we'll create a hypothetical plugin named `Hello ScanCode`.
+To illustrate the creation of a simple post-scan plugin, we'll create a hypothetical plugin named `Hello ScanCode`.  We'll create 3 folders:
 
-### The top-level folder
+A. Top-level folder -- `/hello-scancode/`
+B. `/src/` folder
+C. `/hello_scancode/` folder
+
+### A. The top-level folder -- `/hello-scancode/`
 
 (1) In the `/scancode-toolkit/plugins/` directory, add a folder with a relevant name, e.g., `hello-scancode`.  This folder will hold all of your plugin code.
 
 (2) Inside the `/hello-scancode/` folder you'll need to add a new folder named `src` and 7 files.
-* `/src/` -- This folder will contain your primary Python code and is discussed in more detail in the following section.
-* `.gitignore` -- See, e.g., [/plugins/scancode-ignore-binaries/.gitignore](https://github.com/nexB/scancode-toolkit/blob/develop/plugins/scancode-ignore-binaries/.gitignore)
+
+`/src/` -- This folder will contain your primary Python code and is discussed in more detail in the following section.
+
+`.gitignore` -- See, e.g., [/plugins/scancode-ignore-binaries/.gitignore](https://github.com/nexB/scancode-toolkit/blob/develop/plugins/scancode-ignore-binaries/.gitignore)
 
 ```
 /build/
@@ -131,7 +137,7 @@ setup(
 
 ```
 
-### The `/src/` folder
+### B. The `/src/` folder
 
 (1) Add an `__init__.py` file inside the `src` folder.  This file can be empty, and is used to indicate that the folder should be treated as a Python package directory.  [No longer required when ScanCode moves from Python 2.7 to 3.5+?]
 
@@ -143,7 +149,7 @@ setup(
 
 `hello` refers to the name of the command flad, the first `hello_scancode` is the name of the folder we just created, the second `hello_scancode` is the name of the `.py` file containing our code (discussed in the next section), and `SayHello` is the name of the `PostScanPlugin` class we create in that file (also discussed below).
 
-### The `/hello_scancode/` folder
+### C. The `/hello_scancode/` folder
 
 (1) Add an `__init__.py` file inside the `hello_scancode` folder.
 

@@ -24,6 +24,15 @@ This wiki page will focus on manually-installed post-scan plugins.
 
 ## Example Plugin: Hello ScanCode
 
-To help illustrate the creation of a simple post-scan plugin, we'll walk through the steps to create Hello ScanCode [coming soon -- currently a WIP].
+To illustrate the creation of a simple post-scan plugin, we'll create a hypothetical plugin named `Hello ScanCode`.
+
+* In the `/scancode-toolkit/plugins/` directory, add a folder with a relevant name, e.g., `hello-scancode`.
+* Inside the `hello-scancode` folder, add an `__init__.py` file.  This file can be empty, and is used to indicate that the folder should be treated as a Python package directory.
+  * x
+* x
+
+
+***
+
 
 [More to come.]

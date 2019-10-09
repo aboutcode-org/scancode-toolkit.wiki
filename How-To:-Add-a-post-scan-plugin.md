@@ -1,3 +1,5 @@
+# Add A Post-Scan Plugin
+
 ## Introduction
 
 ### Automatic vs. Manual Installation
@@ -17,18 +19,18 @@ These plugins do not require any additional installation steps and can be used a
 ScanCode is also designed to use post-scan plugins that must be installed separately from the installation of ScanCode.  The code for this sort of plugin is located here:
 
 ```
-https://github.com/nexB/scancode-toolkit/tree/develop/plugins
+https://github.com/nexB/scancode-toolkit/tree/develop/plugins/
 ```
 
 This wiki page will focus on manually-installed post-scan plugins.
 
-## Example Plugin: Hello ScanCode
+## Example Post-Scan Plugin: Hello ScanCode
 
-To illustrate the creation of a simple post-scan plugin, we'll create a hypothetical plugin named `Hello ScanCode`.  We'll create 3 folders:
+To illustrate the creation of a simple post-scan plugin, we'll create a hypothetical plugin named `Hello ScanCode`.  We'll start by creating three folders:
 
 1. Top-level folder -- `/scancode-hello/`
-2. `/src/` folder
-3. `/hello_scancode/` folder
+2. 2nd-level folder -- `/src/`
+3. 3rd-level folder -- `/hello_scancode/`
 
 ### 1. Top-level folder -- `/scancode-hello/`
 
@@ -101,7 +103,7 @@ from setuptools import setup
 desc = '''A ScanCode post-scan plugin to to illustrate the creation of a simple post-scan plugin.'''
 
 setup(
-    name='hello-scancode',
+    name='scancode-hello',
     version='1.0.0',
     license='Apache-2.0 with ScanCode acknowledgment',
     description=desc,
@@ -138,7 +140,7 @@ setup(
 
 ```
 
-### 2. The `/src/` folder
+### 2. 2nd-level folder -- `/src/`
 
 A. Add an `__init__.py` file inside the `src` folder.  This file can be empty, and is used to indicate that the folder should be treated as a Python package directory.  
 
@@ -155,7 +157,7 @@ B. Add a folder that will contain our primary code -- we'll name the folder `hel
 * The second `hello_scancode` is the name of the `.py` file containing our code (discussed in the next section).
 * `SayHello` is the name of the `PostScanPlugin` class we create in that file (see sample code below).
 
-### 3. The `/hello_scancode/` folder
+### 3. 3rd-level folder -- `/hello_scancode/`
 
 A. Add an `__init__.py` file inside the `hello_scancode` folder.  As noted above, this file can be empty.
 
@@ -238,6 +240,6 @@ class SayHello(PostScanPlugin):
 
 ## More-complex examples
 
-By its nature this Hello ScanCode example is quite simple.  For examples of more-complex structures and functionalities you can take a look at the other post-scan plugins for guidance and ideas.  
+This Hello ScanCode example is quite simple.  For examples of more-complex structures and functionalities you can take a look at the other post-scan plugins for guidance and ideas.  
 
 One good example is the License Policy post-scan plugin.  This plugin is installed when ScanCode is installed and consequently is not located in the `/plugins/` directory used for manually-installed post-scan plugins.  The code for the License Policy plugin can be found at [/scancode-toolkit/src/licensedcode/plugin_license_policy.py](scancode-toolkit/src/licensedcode/plugin_license_policy.py) and illustrates how a plugin can be used to analyze the results of a ScanCode scan using external data files and add the results of that analysis as a new field in the ScanCode JSON output file.

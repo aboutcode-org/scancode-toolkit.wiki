@@ -244,6 +244,12 @@ class SayHello(PostScanPlugin):
         print('\nHello ScanCode!!\n')
 ```
 
+## Load the plugin
+
+* To load and use the plugin in the normal course, navigate to the plugin's root folder (in this example: `/plugins/scancode-hello/`) and run `pip install .` (don't forget the final `.`).  
+
+* If you're developing and want to test your work, save your edits and run `pip install -e .` from the same folder.
+
 ## More-complex examples
 
 This Hello ScanCode example is quite simple.  For examples of more-complex structures and functionalities you can take a look at the other post-scan plugins for guidance and ideas.  

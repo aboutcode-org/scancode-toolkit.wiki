@@ -26,7 +26,13 @@ This wiki page will focus on manually-installed post-scan plugins.
 
 ## Example Post-Scan Plugin: Hello ScanCode
 
-To illustrate the creation of a simple post-scan plugin, we'll create a hypothetical plugin named `Hello ScanCode`.  We'll start by creating three folders:
+To illustrate the creation of a simple post-scan plugin, we'll create a hypothetical plugin named `Hello ScanCode`, which will print `Hello ScanCode!` in your terminal after you've run a scan.  Your command will look like something like this:
+
+```
+scancode -i -n 2 <path to target codebase> --hello --json <path to JSON output file> --csv <path to CSV output file>
+```
+
+We'll start by creating three folders:
 
 1. Top-level folder -- `/scancode-hello/`
 2. 2nd-level folder -- `/src/`

@@ -1,3 +1,5 @@
+Notes: this is the initial design for ScanCode plugins. The actual architecture evolved and is different.
+
 ### Abstract:
 This project’s purpose is to create a decoupled plugin architecture for scancode such that it can handle plugins at different stages of a scan and can be coupled at runtime.
 These stages would be

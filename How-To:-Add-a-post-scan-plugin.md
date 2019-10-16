@@ -29,7 +29,7 @@ This wiki page will focus on manually-installed post-scan plugins.
 To illustrate the creation of a simple post-scan plugin, we'll create a hypothetical plugin named `Hello ScanCode`, which will print `Hello ScanCode!` in your terminal after you've run a scan.  Your command will look like something like this:
 
 ```
-scancode -i -n 2 <path to target codebase> --hello --json <path to JSON output file> --csv <path to CSV output file>
+scancode -i -n 2 <path to target codebase> --hello --json <path to JSON output file>
 ```
 
 We'll start by creating three folders:
@@ -150,8 +150,6 @@ setup(
 
 A. Add an `__init__.py` file inside the `src` folder.  This file can be empty, and is used to indicate that the folder should be treated as a Python package directory.  
 
-> [No longer required when ScanCode moves from Python 2.7 to 3.5+?]
-
 B. Add a folder that will contain our primary code -- we'll name the folder `hello_scancode`.  If you look at the example of the `setup.py` file above, you'll see this line in the `entry_points` section:
 
 ```
@@ -170,8 +168,6 @@ A. Add an `__init__.py` file inside the `hello_scancode` folder.  As noted above
 B. Add a `hello_scancode.py` file.
 
 ##### Notice at the top of the file
-
-> [What notice text is required?  Suggested?]
 
 ```
 #

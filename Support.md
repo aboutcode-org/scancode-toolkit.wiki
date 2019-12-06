@@ -1,4 +1,5 @@
+Read more about ScanCode here: [https://scancode-toolkit.readthedocs.io/en/latest/](https://scancode-toolkit.readthedocs.io/en/latest/). 
 
-Post questions and bugs as Github tickets at: https://github.com/nexB/scancode-toolkit/issues
+If you are **new** to Scancode, start [here](https://scancode-toolkit.readthedocs.io/en/latest/getting-started/newcomer.html).
 
-Ask question on StackOverflow using the [scancode] tag.
+The updated **Support** documentation page is now [here](https://scancode-toolkit.readthedocs.io/en/latest/misc/support.html).

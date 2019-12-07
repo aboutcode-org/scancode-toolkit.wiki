@@ -1,39 +1,5 @@
-ScanCode allows you to scan a codebase for license, copyright and other interesting information that can be discovered in files. The following options are available for detection when using ScanCode Toolkit:
+Read more about ScanCode here: [https://scancode-toolkit.readthedocs.io/en/latest/](https://scancode-toolkit.readthedocs.io/en/latest/). 
 
-| Syntax Option   | Clue/Information                      |
-|-----------------|---------------------------------------|
-| -c, --copyright | Scan for copyrights. [default]        |
-| -l, --license   | Scan for licenses. [default]          |
-| -i, --info      | Scan for file information. [default]  |
-| -p, --package   | Scan for packages. [default]          |
-| -e, --email     | Scan for emails.                      |
-| -u, --url       | Scan for urls.                        |
+If you are **new** to Scancode, start [here](https://scancode-toolkit.readthedocs.io/en/latest/getting-started/newcomer.html).
 
-The following examples will use the ```samples``` directory that is provided with the [ScanCode Toolkit code](https://github.com/nexB/scancode-toolkit/tree/master/samples). All examples will be saved in the html-app format, which is a dynamic, interactive html page. The other formats options are a JSON file and a static html file. See [How-To: Run a scan](https://github.com/nexB/scancode-toolkit/wiki/How-To:-Run-a-scan) for more information. 
-
-## Scan for all clues:
-
-To scan for licenses, copyrights, urls, emails, package information, and file information
-
-    ./scancode -clip -e -u --html samples.html samples
-
-
-## Scan for license and copyright clues:
-    
-    ./scancode -cl --html samples.html samples
-
-## Scan for emails and URLs:
-
-    ./scancode -e -u --html samples.html samples
-
-## Scan for package information:
-
-    ./scancode -p --html samples.html samples
-
-## Scan for file information:
-   
-    ./scancode -i --html samples.html samples
-
-## To see more example scans:
-
-    ./scancode --examples
+The updated **How to set what will be detected in the Scan** page is now [here](https://scancode-toolkit.readthedocs.io/en/latest/tutorials/how_to_set_what_will_be_detected_in_a_scan.html).

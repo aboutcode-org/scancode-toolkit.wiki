@@ -1,14 +1,5 @@
-ScanCode Toolkit provides archive extraction. This command can be used before running a scan over a codebase in order to ensure all archives are extracted. Archives found inside an extracted archive are extracted recursively. Extraction is done in-place in a directory and named ```'-extract'```
+Read more about ScanCode here: [https://scancode-toolkit.readthedocs.io/en/latest/](https://scancode-toolkit.readthedocs.io/en/latest/). 
 
+If you are **new** to Scancode, start [here](https://scancode-toolkit.readthedocs.io/en/latest/getting-started/newcomer.html).
 
-[[https://github.com/nexB/scancode-toolkit/wiki/scancode-toolkit-extract.png]]
-
-## Usage: 
-
-    ./extractcode [OPTIONS] <input>
-
-## Extraction example:
-
-Extract all archives found in the ```samples``` directory:
-
-    ./extractcode samples
+The updated **How To Extract Archives** documentation page is now [here](https://scancode-toolkit.readthedocs.io/en/latest/tutorials/how_to_extract_archives.html).

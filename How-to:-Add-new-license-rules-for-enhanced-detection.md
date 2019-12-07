@@ -1,5 +1,5 @@
-ScanCode relies on license rules to detect licenses. A rule is a simple text file containing a license text or notice or mention. And a small YAML text file that tells ScanCode which licenses to report when the text is detected. 
+Read more about ScanCode here: [https://scancode-toolkit.readthedocs.io/en/latest/](https://scancode-toolkit.readthedocs.io/en/latest/). 
 
-See the [FAQ](https://github.com/nexB/scancode-toolkit/wiki/FAQ) for a high level description of [how to add a new rule](https://github.com/nexB/scancode-toolkit/wiki/How-to:-Add-new-license-rules-for-enhanced-detection).
+If you are **new** to Scancode, start [here](https://scancode-toolkit.readthedocs.io/en/latest/getting-started/newcomer.html).
 
-See the [#257 issue](https://github.com/nexB/scancode-toolkit/issues/257) and the related [#258 pull request](https://github.com/nexB/scancode-toolkit/pull/258) for an example: this adds a new rule to detect a combination of MIT or GPL.
+The updated **How to Add New License Rules for Enhanced Detection** page is now [here](https://scancode-toolkit.readthedocs.io/en/latest/how-to-guides/add_new_license_detection_rule.html).
